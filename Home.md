@@ -1,7 +1,7 @@
-# B2SHARE-FAIR: enabling B2SHARE to behave as a FAIR Data Point
+# Enabling B2SHARE to behave as a FAIR Data Point
 
 ## Project overview:
-The goal is to enable EUDAT B2SHARE to be compliant to the FAIR Data Point (FDP) specification [1], i.e. enable B2SHARE to capture metadata as FDP by implementing a proxy of B2SHARE API interfaces. FDP metadata specification consists of 4 layers of metadata: 
+The goal of B2SHARE-FAIR project is to enable EUDAT B2SHARE to be compliant to the FAIR Data Point (FDP) specification [1], i.e. enable B2SHARE to capture metadata as FDP by implementing a proxy of B2SHARE API interfaces. FDP metadata specification consists of 4 layers of metadata: 
 L1. Metadata about the data repository
 L2. Metadata about the catalog/groups of datasets
 L3. Metadata about the datasets
