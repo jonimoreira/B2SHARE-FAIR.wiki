@@ -1,4 +1,4 @@
-# Enabling B2SHARE to behave as a FAIR Data Point
+# POC: enabling B2SHARE to behave as a FAIR Data Point
 
 ## Project scope
 This Figure illustrates the simplified lifecycle of EUDAT [1] data management approach supported by the FAIR data principles. The highlighted parts limit the scope of this project for B2SHARE service [2], fitting into: 
@@ -6,9 +6,6 @@ This Figure illustrates the simplified lifecycle of EUDAT [1] data management ap
 * (ii) re-using data with metadata for findability.
 
 ![Scope](https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/docs/scope.png) 
-
-## Resources
-
 
 ## Project goal
 The goal of B2SHARE-FAIR project is to enable EUDAT B2SHARE to be compliant to the FAIR Data Point (FDP) specification [3], i.e. enable B2SHARE to capture metadata as FDP by implementing a proxy of B2SHARE API interfaces. FDP metadata specification consists of 4 layers of metadata: 
@@ -27,7 +24,13 @@ To achieve the aforementioned goal, it is required to extend B2SHARE service, ac
 * L4. Metadata about the dataset’s distributions: different concrete serialization for the same datasets, e.g., XML, CSV, Excel, relational database, etc. In B2SHARE these metadata is reflected by the files uploaded within a record. Therefore, the CRUD operations of these metadata must use the same approach of the CRUD of files (B2SHARE). 
 
 An ontological analysis of B2SHARE service was performed and the main parts of the conceptual model are illustrated below:
-![Scope](https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/docs/scope.png) 
+* B2SHARE information system:
+![B2SHARE information system](https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/docs/conceptualmodel_B2SHARE_system.png) 
+
+* B2SHARE entities:
+![B2SHARE entities ("concepts")](https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/docs/conceptualmodel_B2SHARE_entities.png) 
+
+Obs.: The ontological language OntoUML, the language of the Unified Foundational Ontology (UFO), was used.
 
 ## Solution architecture
 
@@ -86,6 +89,16 @@ Obs.2: The process to change root (generic) and community (custom) metadata sche
 (c) Validate accessibility of sensitive data ("A" from FAIR), e.g. patient data;
 
 * Discuss if the Publishing Roles Ontology (PRO) [4] should play a role for the accessibility definition.
+
+## Main EUDAT resources
+* B2SHARE API: https://B2SHARE.eudat.eu/help/api
+* B2SHARE GitHub repository: https://github.com/EUDAT-B2SHARE/B2SHARE
+* Deployment Training Module: https://github.com/EUDAT-Training/B2SHARE-Training/tree/devel/deploy
+* B2SHARE install documentation ("demo" environment): https://github.com/EUDAT-B2SHARE/B2SHARE/blob/evolution/INSTALL.rst
+* B2SHARE administration documentation: https://github.com/EUDAT-B2SHARE/B2SHARE/tree/evolution/docs
+* B2FIND SEARCH API: https://eudat.eu/services/userdoc/B2FIND-usage
+* B2FIND metadata ingestion code: https://github.com/EUDAT-B2FIND/md-ingestion
+* B2FIND integration approach for new metadata: https://eudat.eu/services/userdoc/B2FIND-integration
 
 ## References
 [1] 
