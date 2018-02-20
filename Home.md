@@ -30,7 +30,19 @@ An ontological analysis of B2SHARE service was performed and the main parts of t
 * B2SHARE entities:
 ![B2SHARE entities ("concepts")](https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/docs/conceptualmodel_B2SHARE_entities.png) 
 
-Obs.: The ontological language OntoUML, the language of the Unified Foundational Ontology (UFO), was used.
+Obs.: The ontological language OntoUML [XX], the language of the Unified Foundational Ontology (UFO), was used.
+
+Basic concepts
+1-	(Scientific) community: roles of creating and maintaining metadata schemas and curating the datasets which are part of a scientific domain or research project. B2SHARE users can be part of one or more communities. 
+2-	Community administrator: selected member of a community with grants needed for the metadata schema definitions and record curation tasks.
+3-	Record: Any user can upload scientific datasets into B2SHARE within a data record. A record is comprised of data files and associated metadata schema. A record is always connected to one scientific community which has the role of curating and maintaining it.
+4-	Metadata schema: a set of record metadata fields and their constraints/rules/formats. A record contains a set of common metadata fields and a set of custom metadata blocks. This metadata is not free form, however, but is governed by static schemas; the common metadata schema is set by B2SHARE and defines a superset of Dublin Core elements, while the schema for the custom metadata block is specific to each community and can be customized by the community administrators. The schemas are formally defined in the JSON Schema format. A special HTTP API call is available for retrieving the JSON Schema of a record in a specific community. In order to be accepted, the records submitted to a community must conform to the schema required by the community.
+5-	Root (generic) metadata schema: a metadata schema applied to any record, i.e. common fixed metadata fields for all communities.  
+6-	Community (custom) metadata schema: custom metadata blocks, each block containing related metadata fields. 
+7-	Record states: a data record can exist in several states. 
+8-	Record 'draft' state: Immediately after creation a record enters the draft state. In this state the record is only accessible by its owner and can be freely modified: its metadata can be changed and files can be uploaded into or removed from it. 
+9-	Record 'published' state: a draft can be published at any time, and through this action it changes its state from 'draft' to 'published', is assigned Persistent Identifiers (PID), and becomes publicly accessible. The list of files in a published record cannot be changed.
+
 
 ## Solution architecture
 
@@ -101,7 +113,8 @@ Obs.2: The process to change root (generic) and community (custom) metadata sche
 * B2FIND integration approach for new metadata: https://eudat.eu/services/userdoc/B2FIND-integration
 
 ## References
-[1] 
+[1] https://eudat.eu/eudat-cdi
 [2] https://www.eudat.eu/services/b2share
 [3] https://github.com/DTL-FAIRData/FAIRDataPoint/wiki/FAIR-Data-Point-Specification
+[XX] https://ontouml.org/
 [4] https://sparontologies.github.io/pro/current/pro.html
