@@ -7,7 +7,10 @@ This Figure illustrates the simplified lifecycle of EUDAT [1] data management ap
 
 ![Scope](https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/docs/scope.png) 
 
-## Project goal:
+## Resources
+
+
+## Project goal
 The goal of B2SHARE-FAIR project is to enable EUDAT B2SHARE to be compliant to the FAIR Data Point (FDP) specification [3], i.e. enable B2SHARE to capture metadata as FDP by implementing a proxy of B2SHARE API interfaces. FDP metadata specification consists of 4 layers of metadata: 
 * L1. Metadata about the data repository
 * L2. Metadata about the catalog/groups of datasets
@@ -16,11 +19,21 @@ The goal of B2SHARE-FAIR project is to enable EUDAT B2SHARE to be compliant to t
  
 The content of these metadata needs to be stored and, once having the metadata stored, the metadata needs to be exposed also according to FDP specification.
 
+## Requirements
+To achieve the aforementioned goal, it is required to extend B2SHARE service, accommodating the 4 layers of FDP metadata:
+* L1. Metadata about the data repository: the data repository should be “fixed” as B2SHARE (EUDAT) website, thus, the fields should be incorporated for an unique instance, being configurable by the administrator, thus, this metadata can be stored in a configuration file.
+* L2. Metadata about the catalog/groups of datasets: the catalog of datasets can be mapped to the communities of B2SHARE. Therefore, the CRUD operations of these metadata must use the same approach of the CRUD of communities (B2SHARE).
+* L3. Metadata about the datasets: the dataset concept from FDP can be mapped to the records registered within B2SHARE. Therefore, the CRUD operations of these metadata must use the same approach of the CRUD of records (B2SHARE).
+* L4. Metadata about the dataset’s distributions: different concrete serialization for the same datasets, e.g., XML, CSV, Excel, relational database, etc. In B2SHARE these metadata is reflected by the files uploaded within a record. Therefore, the CRUD operations of these metadata must use the same approach of the CRUD of files (B2SHARE). 
+
+An ontological analysis of B2SHARE service was performed and the main parts of the conceptual model are illustrated below:
+![Scope](https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/docs/scope.png) 
+
 ## Solution architecture
 
 ## Code structure
 
-## Conclusion and open issues
+## Conclusions and outcomes
 
 Among the open issues discovered as outcome of this POC, we highlight:
 *(1) Adopt a methodology to create the translations for the root and community schemas, i.e. for each metadata of the record level (FDP dataset):
