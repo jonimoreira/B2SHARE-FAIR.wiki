@@ -47,6 +47,27 @@ Basic concepts (from [XX]):
 
 ## Code structure
 
+## Validation
+Performance analysis of the total transaction time to access a resource, comparing: 
+(A) access B2SHARE-FAIR REST API resource x (B) access equivalent (mapped) BS2SHARE REST API resource
+
+1. (A) '/fdp/' ==> (B) '/api/'
+2. (A) '/catalogs/' ==> (B) '/communities/'
+3. (A) '/catalogs/{_id}' ==> (B) '/communities/{_id}'
+4. (A) '/datasets/' ==> (B) '/records/'
+5. (A) '/datasets/{_id}' ==> (B) '/records/{_id}'
+6. (A) '/datasets/{_qs}' ==> (B) '/records/{_qs}'
+7. (A) '/distributions/{_id}' ==> (B) '/files/{_id}'
+
+Test cases compute the total time to access the resource 1000 times (consecutively) 
+1. One test case
+2. One test case
+3. Five test cases: five communities pre-selected (list) 
+4. One test case
+5. Ten test cases: ten records pre-selected, varying the number of files and metadata descriptions
+6. Two test cases: two query strings pre-selected
+7. Ten test cases: ten files (buckets) pre-selected, varying the number of contents (versions)
+
 ## Conclusions and outcomes
 
 Among the open issues discovered as outcome of this POC, we highlight:
