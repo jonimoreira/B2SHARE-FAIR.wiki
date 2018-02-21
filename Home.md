@@ -59,7 +59,7 @@ Performance analysis of the total transaction time to access a resource, compari
 6. (A) '/datasets/{_qs}' ==> (B) '/records/{_qs}'
 7. (A) '/distributions/{_id}' ==> (B) '/files/{_id}'
 
-Test cases compute the total time to access the resource 1000 times (consecutively) 
+Test cases compute the total time to access the resource 1000 times (consecutively):
 1. One test case
 2. One test case
 3. Five test cases: five communities pre-selected (list) 
@@ -67,6 +67,26 @@ Test cases compute the total time to access the resource 1000 times (consecutive
 5. Ten test cases: ten records pre-selected, varying the number of files and metadata descriptions
 6. Two test cases: two query strings pre-selected
 7. Ten test cases: ten files (buckets) pre-selected, varying the number of contents (versions)
+
+Test data (input):
+1. NA
+2. NA
+3. <URL in GitHub for communities pre-selected or here?> 
+4. NA
+5. <URL in GitHub for communities pre-selected or here?> 
+6. <URL in GitHub for communities pre-selected or here?> 
+7. <URL in GitHub for communities pre-selected or here?> 
+
+Results (total transaction time):
+1. (A) XXms ==> (B) YYms, difference = 
+2. (A) XXms ==> (B) YYms, difference = 
+3. Average: (A) XXms ==> (B) YYms, difference = 
+4. (A) XXms ==> (B) YYms, difference = 
+5. Average: (A) XXms ==> (B) YYms, difference = 
+6. Average: (A) XXms ==> (B) YYms, difference = 
+7. Average: (A) XXms ==> (B) YYms, difference = 
+
+<add bar graph: x = #test case; y = XXms; bar 1 (A), bar 2 (B)
 
 ## Conclusions and outcomes
 
