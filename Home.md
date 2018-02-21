@@ -2,13 +2,18 @@
 
 ## Project scope
 This Figure illustrates the simplified lifecycle of EUDAT [1] data management approach supported by the FAIR data principles. The highlighted parts limit the scope of this project for B2SHARE service [2], fitting into: 
-* (i) preserving data with metadata for interoperability and reuse; and 
-* (ii) re-using data with metadata for findability.
+* preserving data with metadata for interoperability and reuse; and 
+* re-using data with metadata for findability.
 
 ![Scope](https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/docs/scope.png) 
 
 ## Project goal
-The goal of B2SHARE-FAIR project is to enable EUDAT B2SHARE to be compliant to the FAIR Data Point (FDP) specification [3], i.e. enable B2SHARE to capture metadata as FDP by implementing a proxy of B2SHARE API interfaces. FDP metadata specification consists of 4 layers of metadata: 
+Design problem: how to improve the “FAIRness” of B2SHARE?
+How to make B2SHARE compliant with the FAIR data principles?
+
+Goal:  
+The goal of B2SHARE-FAIR project is to demonstrate how B2SHARE can behave as a FDP. This POC demonstrates how to enable EUDAT B2SHARE to be compliant with the FAIR Data Point (FDP) specification [3], i.e. enable B2SHARE to capture metadata as FDP by implementing a proxy of B2SHARE API interfaces. 
+FDP metadata specification consists of 4 layers of metadata: 
 * **L1. Metadata about the data repository**
 * **L2. Metadata about the catalog/groups of datasets**
 * **L3. Metadata about the datasets**
@@ -17,11 +22,10 @@ The goal of B2SHARE-FAIR project is to enable EUDAT B2SHARE to be compliant to t
 The content of these metadata needs to be stored and, once having the metadata stored, the metadata needs to be exposed also according to FDP specification.
 
 ## Requirements
-To achieve the aforementioned goal, it is required to extend B2SHARE service, accommodating the 4 layers of FDP metadata:
-* **L1. Metadata about the data repository**: the data repository should be “fixed” as B2SHARE (EUDAT) website, thus, the fields should be incorporated for an unique instance, being configurable by the administrator, thus, this metadata can be stored in a configuration file.
-* **L2. Metadata about the catalog/groups of datasets**: the catalog of datasets can be mapped to the communities of B2SHARE. Therefore, the CRUD operations of these metadata must use the same approach of the CRUD of communities (B2SHARE).
-* **L3. Metadata about the datasets**: the dataset concept from FDP can be mapped to the records registered within B2SHARE. Therefore, the CRUD operations of these metadata must use the same approach of the CRUD of records (B2SHARE).
-* **L4. Metadata about the dataset’s distributions**: different concrete serialization for the same datasets, e.g., XML, CSV, Excel, relational database, etc. In B2SHARE these metadata is reflected by the files uploaded within a record. Therefore, the CRUD operations of these metadata must use the same approach of the CRUD of files (B2SHARE). 
+
+.R1 Develop “non-intrusive” solution (decoupled to B2SHARE): use B2SHARE REST API to access data
+.R2 Improve semantic interoperability of B2SHARE: enable B2SHARE REST API to provide semantic data (annotated)
+.R3 Identify mappings between B2SHARE and FDP: align B2SHARE terminology with FDP metadata layers
 
 An ontological analysis of B2SHARE service was performed and the main parts of the conceptual model are illustrated below:
 * B2SHARE information system:
@@ -43,7 +47,19 @@ Basic concepts (from [XX]):
 8. **Record 'draft' state**: Immediately after creation a record enters the draft state. In this state the record is only accessible by its owner and can be freely modified: its metadata can be changed and files can be uploaded into or removed from it. 
 9. **Record 'published' state**: a draft can be published at any time, and through this action it changes its state from 'draft' to 'published', is assigned Persistent Identifiers (PID), and becomes publicly accessible. The list of files in a published record cannot be changed.
 
+To achieve the aforementioned goal, it is required to extend B2SHARE service, accommodating the 4 layers of FDP metadata:
+* **L1. Metadata about the data repository**: the data repository should be “fixed” as B2SHARE (EUDAT) website, thus, the fields should be incorporated for an unique instance, being configurable by the administrator, thus, this metadata can be stored in a configuration file.
+* **L2. Metadata about the catalog/groups of datasets**: the catalog of datasets can be mapped to the communities of B2SHARE. Therefore, the CRUD operations of these metadata must use the same approach of the CRUD of communities (B2SHARE).
+* **L3. Metadata about the datasets**: the dataset concept from FDP can be mapped to the records registered within B2SHARE. Therefore, the CRUD operations of these metadata must use the same approach of the CRUD of records (B2SHARE).
+* **L4. Metadata about the dataset’s distributions**: different concrete serialization for the same datasets, e.g., XML, CSV, Excel, relational database, etc. In B2SHARE these metadata is reflected by the files uploaded within a record. Therefore, the CRUD operations of these metadata must use the same approach of the CRUD of files (B2SHARE). 
+
+Obs.: The analysis was performed from Jun/2017 to Aug/2017, which included the system analysis, detailing of requirements, scope and study of the solution considering the available resources.
+
 ## Solution architecture
+The solution is a proxy of B2SHARE REST API, which 
+
+Communication diagram of 
+
 
 ## Code structure
 
