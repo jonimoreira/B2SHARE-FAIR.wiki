@@ -80,17 +80,15 @@ The implementation technology for the POC was chosen according to prior knowledg
 
 ## Code structure
 
-* `B2SHARE-FAIR/src/fair/`
-https://github.com/jonimoreira/B2SHARE-FAIR/tree/master/src/fair
-* `B2SHARE-FAIR/src/mapper/`
-https://github.com/jonimoreira/B2SHARE-FAIR/tree/master/src/mapper
-* `B2SHARE-FAIR/src/proxy/`
-https://github.com/jonimoreira/B2SHARE-FAIR/tree/master/src/proxy
+* `B2SHARE-FAIR/src/fair/` contains the models that represent input data and the translation functions.
+* `B2SHARE-FAIR/src/mapper/` contains the mapper from JSON to base models.
+* `B2SHARE-FAIR/src/proxy/` contains the application endpoints and resources.
+* `B2SHARE-FAIR/ontologies/` contains the B2SHARE ontology developed with the predicates (properties) that we considered specific of B2SHARE service.
 
-translations.py
+Obs.: the translations serializing the data in JSON-LD are implemented in `B2SHARE-FAIR/src/fair/translators.py`
 
 ## Deployment
-This solution was developed and test in a server Ubuntu 14 and Python 3.5.2. The requirements for deployment are in: 
+This solution was developed and test in a server Ubuntu 14 and Python 3.5.2. The requirements for deployment are in: https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/requirements.txt
 
 ## Validation
 Performance analysis of the total transaction time to access a resource, comparing: 
