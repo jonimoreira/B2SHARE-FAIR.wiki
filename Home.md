@@ -47,6 +47,8 @@ Basic concepts (from [XX]):
 
 ## Code structure
 
+## Deployment
+
 ## Validation
 Performance analysis of the total transaction time to access a resource, comparing: 
 (A) access B2SHARE-FAIR REST API resource x (B) access equivalent (mapped) BS2SHARE REST API resource
