@@ -62,22 +62,34 @@ The solution is inspired in the research on model-driven engineering (MDE) and s
 
 ![B2SHARE entities ("concepts")](https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/docs/mde_transformations_bambrilla.png) 
 
-**Definition. semantic translation: ** “process of changing the underlying semantics of a piece of knowledge. Given some information described semantically, in terms of a source ontology, it is transformed into information described in terms of a target ontology” [XX]
+**Def. Semantic translation**: “process of changing the underlying semantics of a piece of knowledge. Given some information described semantically, in terms of a source ontology, it is transformed into information described in terms of a target ontology” [XX]
 
-Although B2SHARE does not provide an ontology, we consider its metadata model as a "piece of knowledge". Therefore, the solution is the implementation of translations from B2SHARE REST API resources (source) to FDP levels (target) to be executed at runtime as a proxy of B2SHARE REST API. The communication diagram illustrating the translation of the first level of FDP, the data repository itself. The user accesses B2SHARE-FAIR REST API, which makes a synchronous call to B2SHARE REST API and transforms the data received (as JSON) to JSON-LD, providing data semantically enriched. 
+Although B2SHARE does not provide an ontology, we consider its metadata model as a "piece of knowledge". Therefore, the solution is the implementation of translations from B2SHARE REST API resources (source) to FDP levels (target) to be executed at runtime as a proxy of B2SHARE REST API. The communication diagram illustrating the translation of the third level of FDP, the data repository itself. The user accesses B2SHARE-FAIR REST API, which makes a synchronous call to B2SHARE REST API and transforms the data received (as JSON) to JSON-LD, providing data semantically enriched. 
 
 ![B2SHARE entities ("concepts")](https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/docs/communication_diagram.png) 
+
+The solution is implemented through GET endpoints, illustrated in figure below. FDP level 1 (data repository) is implemented through `/fdp/`, which makes synchronous call to `/api/` resource. FDP level 2 (catalog) is implemented through `/catalogs/`, which makes synchronous call to `/communities/` resource. FDP level 3 (dataset) is implemented through `/datasets/`, which makes synchronous call to `/records/` resource. FDP level 4 (distribution) is implemented through `/distributions/`, which makes synchronous call to `/files/` resource.
+ 
+![B2SHARE entities ("concepts")](https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/docs/components_diagram.png) 
 
 A methodology based on MDE is adopted to design the translations as a set of mappings. The image below shows the design of the mappings of FDP level 2 (catalog), where each metadata field of the source is analyzed and an is used to find an equivalent ontology property, either in FDP specifications or other standardized ontologies or a proprietary well founded ontology.
  
 ![B2SHARE entities ("concepts")](https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/docs/translations_level2.png) 
 
+The implementation technology for the POC was chosen according to prior knowledge in libraries for JSON and JSON-LD from different languages and the underlying technology of B2SHARE REST API. Python 3 and PyLD [XX] were chosen for this POC.
+
 ## Code structure
+
+* `B2SHARE-FAIR/src/fair/`
+https://github.com/jonimoreira/B2SHARE-FAIR/tree/master/src/fair
+
+translations.py
 
 ## Deployment
 
 ## Validation
 Performance analysis of the total transaction time to access a resource, comparing: 
+
 (A) access B2SHARE-FAIR REST API resource x (B) access equivalent (mapped) BS2SHARE REST API resource
 
 1. (A) '/fdp/' ==> (B) '/api/'
@@ -170,6 +182,8 @@ Obs.2: The process to change root (generic) and community (custom) metadata sche
 (c) Validate accessibility of sensitive data ("A" from FAIR), e.g. patient data;
 
 * Discuss if the Publishing Roles Ontology (PRO) [4] should play a role for the accessibility definition.
+
+* Apply a caching approach on the proxy side to speed up the solution
 
 ## Main EUDAT resources
 * B2SHARE API: https://B2SHARE.eudat.eu/help/api
