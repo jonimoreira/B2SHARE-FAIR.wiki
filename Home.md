@@ -23,11 +23,11 @@ The content of these metadata needs to be stored and, once having the metadata s
 
 ## Requirements
 
-.R1 Develop “non-intrusive” solution (decoupled to B2SHARE): use B2SHARE REST API to access data
+R1. Develop “non-intrusive” solution (decoupled to B2SHARE): use B2SHARE REST API to access data.
 
-.R2 Improve semantic interoperability of B2SHARE: enable B2SHARE REST API to provide semantic data (annotated)
+R2. Improve semantic interoperability of B2SHARE: enable B2SHARE REST API to provide semantic data (annotated).
 
-.R3 Identify mappings between B2SHARE and FDP: align B2SHARE terminology with FDP metadata layers
+R3. Identify mappings between B2SHARE and FDP: align B2SHARE terminology with FDP metadata layers.
 
 An ontological analysis of B2SHARE service was performed and the main parts of the conceptual model are illustrated below:
 * B2SHARE information system:
@@ -59,12 +59,18 @@ Obs.: The analysis was performed from Jun/2017 to Aug/2017, which included the s
 
 ## Solution architecture
 The solution is inspired in the research on model-driven engineering (MDE) and semantic translations. MDE transformations are illustrated in the figure below, from Brambilla book.
+
 ![B2SHARE entities ("concepts")](https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/docs/mde_transformations_bambrilla.png) 
 
 **Definition. semantic translation: ** “process of changing the underlying semantics of a piece of knowledge. Given some information described semantically, in terms of a source ontology, it is transformed into information described in terms of a target ontology” [XX]
 
 Although B2SHARE does not provide an ontology, we consider its metadata model as a "piece of knowledge". Therefore, the solution is the implementation of translations from B2SHARE REST API resources (source) to FDP levels (target) to be executed at runtime as a proxy of B2SHARE REST API. The communication diagram illustrating the translation of the first level of FDP, the data repository itself. The user accesses B2SHARE-FAIR REST API, which makes a synchronous call to B2SHARE REST API and transforms the data received (as JSON) to JSON-LD, providing data semantically enriched. 
+
 ![B2SHARE entities ("concepts")](https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/docs/communication_diagram.png) 
+
+A methodology based on MDE is adopted to design the translations as a set of mappings. The image below shows the design of the mappings of FDP level 2 (catalog), where each metadata field of the source is analyzed and an is used to find an equivalent ontology property, either in FDP specifications or other standardized ontologies or a proprietary well founded ontology.
+ 
+![B2SHARE entities ("concepts")](https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/docs/translations_level2.png) 
 
 ## Code structure
 
