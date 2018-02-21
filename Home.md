@@ -82,10 +82,15 @@ The implementation technology for the POC was chosen according to prior knowledg
 
 * `B2SHARE-FAIR/src/fair/`
 https://github.com/jonimoreira/B2SHARE-FAIR/tree/master/src/fair
+* `B2SHARE-FAIR/src/mapper/`
+https://github.com/jonimoreira/B2SHARE-FAIR/tree/master/src/mapper
+* `B2SHARE-FAIR/src/proxy/`
+https://github.com/jonimoreira/B2SHARE-FAIR/tree/master/src/proxy
 
 translations.py
 
 ## Deployment
+This solution was developed and test in a server Ubuntu 14 and Python 3.5.2. The requirements for deployment are in: 
 
 ## Validation
 Performance analysis of the total transaction time to access a resource, comparing: 
