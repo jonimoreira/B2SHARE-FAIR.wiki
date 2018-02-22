@@ -88,7 +88,10 @@ The implementation technology for the POC was chosen according to prior knowledg
 Obs.: the translations serializing the data in JSON-LD are implemented in `B2SHARE-FAIR/src/fair/translators.py`
 
 ## Deployment
-This solution was developed and test in a server Ubuntu 14 and Python 3.5.2. The requirements for deployment are in: https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/requirements.txt
+This solution was developed and tested in a server Ubuntu 16 and Python 3.5.2. 
+The requirements for deployment are in: https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/requirements.txt
+
+To start the API: `gunicorn proxy.app:api`
 
 ## Validation
 Performance analysis of the total transaction time to access a resource, comparing: 
