@@ -36,9 +36,9 @@ An ontological analysis of B2SHARE service was performed and the main parts of t
 * B2SHARE entities:
 ![B2SHARE entities ("concepts")](https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/docs/conceptualmodel_B2SHARE_entities.png) 
 
-Obs.: The ontological language OntoUML [XX], the language of the Unified Foundational Ontology (UFO), was used.
+**Obs.:** The ontological language OntoUML [4], the language of the Unified Foundational Ontology (UFO), was used.
 
-Basic concepts (from [XX]):
+Basic concepts (from [5]):
 1. **(Scientific) community**: roles of creating and maintaining metadata schemas and curating the datasets which are part of a scientific domain or research project. B2SHARE users can be part of one or more communities. 
 2. **Community administrator**: selected member of a community with grants needed for the metadata schema definitions and record curation tasks.
 3. **Record**: Any user can upload scientific datasets into B2SHARE within a data record. A record is comprised of data files and associated metadata schema. A record is always connected to one scientific community which has the role of curating and maintaining it.
@@ -55,14 +55,14 @@ To achieve the aforementioned goal, it is required to extend B2SHARE service, ac
 * **L3. Metadata about the datasets**: the dataset concept from FDP can be mapped to the records registered within B2SHARE. Therefore, the CRUD operations of these metadata must use the same approach of the CRUD of records (B2SHARE).
 * **L4. Metadata about the dataset’s distributions**: different concrete serialization for the same datasets, e.g., XML, CSV, Excel, relational database, etc. In B2SHARE these metadata is reflected by the files uploaded within a record. Therefore, the CRUD operations of these metadata must use the same approach of the CRUD of files (B2SHARE). 
 
-Obs.: The analysis was performed from Jun/2017 to Aug/2017, which included the system analysis, detailing of requirements, scope and study of the solution considering the available resources.
+**Obs.:** The analysis was performed from Jun/2017 to Aug/2017, which included the system analysis, detailing of requirements, scope and study of the solution considering the available resources.
 
 ## Solution architecture
 The solution is inspired in the research on model-driven engineering (MDE) and semantic translations. MDE transformations are illustrated in the figure below, from Brambilla book.
 
 ![B2SHARE entities ("concepts")](https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/docs/mde_transformations_bambrilla.png) 
 
-**Def. Semantic translation**: “process of changing the underlying semantics of a piece of knowledge. Given some information described semantically, in terms of a source ontology, it is transformed into information described in terms of a target ontology” [XX]
+**Def. Semantic translation**: “process of changing the underlying semantics of a piece of knowledge. Given some information described semantically, in terms of a source ontology, it is transformed into information described in terms of a target ontology” [6]
 
 Although B2SHARE does not provide an ontology, we consider its metadata model as a "piece of knowledge". Therefore, the solution is the implementation of translations from B2SHARE REST API resources (source) to FDP levels (target) to be executed at runtime as a proxy of B2SHARE REST API. The communication diagram illustrating the translation of the third level of FDP, the data repository itself. The user accesses B2SHARE-FAIR REST API, which makes a synchronous call to B2SHARE REST API and transforms the data received (as JSON) to JSON-LD, providing data semantically enriched. 
 
@@ -76,7 +76,7 @@ A methodology based on MDE is adopted to design the translations as a set of map
  
 ![B2SHARE entities ("concepts")](https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/docs/translations_level2.png) 
 
-The implementation technology for the POC was chosen according to prior knowledge in libraries for JSON and JSON-LD from different languages and the underlying technology of B2SHARE REST API. Python 3 and PyLD [XX] were chosen for this POC.
+The implementation technology for the POC was chosen according to prior knowledge in libraries for JSON and JSON-LD from different languages and the underlying technology of B2SHARE REST API. Python 3 and PyLD [7] were chosen for this POC.
 
 ## Code structure
 
@@ -85,7 +85,7 @@ The implementation technology for the POC was chosen according to prior knowledg
 * `B2SHARE-FAIR/src/proxy/` contains the application endpoints and resources.
 * `B2SHARE-FAIR/ontologies/` contains the B2SHARE ontology developed with the predicates (properties) that we considered specific of B2SHARE service.
 
-Obs.: the translations serializing the data in JSON-LD are implemented in `B2SHARE-FAIR/src/fair/translators.py`
+****Obs.:**** the translations serializing the data in JSON-LD are implemented in `B2SHARE-FAIR/src/fair/translators.py`
 
 ## Deployment
 This solution was developed and tested in a server Ubuntu 16 and Python 3.5.2. 
@@ -100,6 +100,7 @@ Performance analysis of the total transaction time to access a resource, compari
 
 1. (A) '/fdp/' ==> (B) '/api/'
 2. (A) '/catalogs/' ==> (B) '/communities/'
+`B2SHARE-FAIR/src/proxy/tests/test_communities.py`
 3. (A) '/catalogs/{_id}' ==> (B) '/communities/{_id}'
 4. (A) '/datasets/' ==> (B) '/records/'
 5. (A) '/datasets/{_id}' ==> (B) '/records/{_id}'
@@ -124,9 +125,13 @@ Test data (input):
 6. <URL in GitHub for communities pre-selected or here?> 
 7. <URL in GitHub for communities pre-selected or here?> 
 
-Results (total transaction time):
+Results (total transaction time of FDP overhead):
 1. (A) XXms ==> (B) YYms, difference = 
-2. (A) XXms ==> (B) YYms, difference = 
+2. 
+10 calls x 10 times: difference = 6.13%, 3 anomalies
+10 calls x 20 times: difference = 6.13%, 3 anomalies
+
+
 3. Average: (A) XXms ==> (B) YYms, difference = 
 4. (A) XXms ==> (B) YYms, difference = 
 5. Average: (A) XXms ==> (B) YYms, difference = 
@@ -203,8 +208,17 @@ Obs.2: The process to change root (generic) and community (custom) metadata sche
 
 ## References
 [1] https://eudat.eu/eudat-cdi
+
 [2] https://www.eudat.eu/services/b2share
+
 [3] https://github.com/DTL-FAIRData/FAIRDataPoint/wiki/FAIR-Data-Point-Specification
-[XX] https://ontouml.org/
-[XX] https://B2SHARE.eudat.eu/help/api
-[4] https://sparontologies.github.io/pro/current/pro.html
+
+[4] https://ontouml.org/
+
+[5] https://B2SHARE.eudat.eu/help/api
+
+[6] Ganzha, M., et al. Streaming semantic translations. in 2017 21st International Conference on System Theory, Control and Computing (ICSTCC). 2017.
+
+[7] https://github.com/digitalbazaar/pyld
+
+[8] https://sparontologies.github.io/pro/current/pro.html
