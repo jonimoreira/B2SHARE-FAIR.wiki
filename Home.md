@@ -85,6 +85,8 @@ The implementation technology for the POC was chosen according to prior knowledg
 * `B2SHARE-FAIR/src/proxy/` contains the application endpoints and resources.
 * `B2SHARE-FAIR/ontologies/` contains the B2SHARE ontology developed with the predicates (properties) that we considered specific of B2SHARE service.
 
+The `/fair/`, `/mapper/`, `/proxy/` are the required sources to execute the POC. Each of these has a `/tests/` sub-folder that can be executed through `pytest` command.
+
 ****Obs.:**** the translations serializing the data in JSON-LD are implemented in `B2SHARE-FAIR/src/fair/translators.py`
 
 ## Deployment
