@@ -97,7 +97,7 @@ To start the API: `gunicorn proxy.app:api`
 
 ## Validation
 Performance analysis of the total transaction time to access a resource, comparing the method call GET: 
-### (A) B2SHARE-FAIR REST API resource x (B) BS2SHARE REST API resource (equivalent/mapped) 
+**(A) B2SHARE-FAIR REST API resource x (B) BS2SHARE REST API resource (equivalent/mapped) **
 
 1. (A) '/fdp/' ==> (B) '/api/' :`B2SHARE-FAIR/src/proxy/tests/test_fdp.py` 
 2. (A) '/catalogs/' ==> (B) '/communities/' : `B2SHARE-FAIR/src/proxy/tests/test_communities.py`
@@ -107,7 +107,7 @@ Performance analysis of the total transaction time to access a resource, compari
 6. (A) '/datasets/{_qs}' ==> (B) '/records/{_qs}'
 7. (A) '/distributions/{_id}' ==> (B) '/files/{_id}'
 
-Test cases compute the total time to access the resource 1000 times (consecutively):
+>> Test cases compute the total time to access the resource 1000 times (consecutively):
 1. One test case executing 10 calls for {10, 20, 30, 40, 50, 100} times. 
 2. One test case executing 10 calls for {10, 20, 30, 40, 50, 100} times. 
 3. Five test cases: five communities pre-selected (list) 
@@ -116,7 +116,7 @@ Test cases compute the total time to access the resource 1000 times (consecutive
 6. Two test cases: two query strings pre-selected
 7. Ten test cases: ten files (buckets) pre-selected, varying the number of contents (versions)
 
-Test data (input):
+>> Test data (input):
 1. NA
 2. NA
 3. <URL in GitHub for communities pre-selected or here?> 
@@ -125,7 +125,7 @@ Test data (input):
 6. <URL in GitHub for communities pre-selected or here?> 
 7. <URL in GitHub for communities pre-selected or here?> 
 
-Results - total transaction time of FDP overhead:
+### Results - total transaction time of FDP overhead:
 
 **Test environment (I)**
 * Test scripts: local VM Ubuntu 16, 4GB memory, 1 CPU, 64-bit
