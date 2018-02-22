@@ -97,11 +97,10 @@ To start the API: `gunicorn proxy.app:api`
 
 ## Validation
 Performance analysis of the total transaction time to access a resource, comparing the method call GET: 
-(A) B2SHARE-FAIR REST API resource x (B) BS2SHARE REST API resource (equivalent/mapped) 
+### (A) B2SHARE-FAIR REST API resource x (B) BS2SHARE REST API resource (equivalent/mapped) 
 
-1. (A) '/fdp/' ==> (B) '/api/'
-2. (A) '/catalogs/' ==> (B) '/communities/'
-`B2SHARE-FAIR/src/proxy/tests/test_communities.py`
+1. (A) '/fdp/' ==> (B) '/api/' :`B2SHARE-FAIR/src/proxy/tests/test_fdp.py` 
+2. (A) '/catalogs/' ==> (B) '/communities/' : `B2SHARE-FAIR/src/proxy/tests/test_communities.py`
 3. (A) '/catalogs/{_id}' ==> (B) '/communities/{_id}'
 4. (A) '/datasets/' ==> (B) '/records/'
 5. (A) '/datasets/{_id}' ==> (B) '/records/{_id}'
@@ -110,7 +109,7 @@ Performance analysis of the total transaction time to access a resource, compari
 
 Test cases compute the total time to access the resource 1000 times (consecutively):
 1. One test case executing 10 calls for {10, 20, 30, 40, 50, 100} times. 
-2. One test case
+2. One test case executing 10 calls for {10, 20, 30, 40, 50, 100} times. 
 3. Five test cases: five communities pre-selected (list) 
 4. One test case
 5. Ten test cases: ten records pre-selected, varying the number of files and metadata descriptions
@@ -127,17 +126,14 @@ Test data (input):
 7. <URL in GitHub for communities pre-selected or here?> 
 
 Results - total transaction time of FDP overhead:
-(I) Test environment 
+
+**Test environment (I)**
 * Test scripts: local VM Ubuntu 16, 4GB memory, 1 CPU, 64-bit
 * B2SHARE-FAIR API: same above (together)
 * B2SHARE API: https://trng-b2share.eudat.eu/
 
-1. (A) XXms ==> (B) YYms, difference = 
-2. 
-10 calls x 10 times: difference = 6.13%, 3 anomalies
-10 calls x 20 times: difference = 6.13%, 3 anomalies
-
-
+1. Min: 7.34%  |  Max: 11.71%
+2. Min: 7.34%  |  Max: 11.71%
 3. Average: (A) XXms ==> (B) YYms, difference = 
 4. (A) XXms ==> (B) YYms, difference = 
 5. Average: (A) XXms ==> (B) YYms, difference = 
