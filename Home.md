@@ -96,9 +96,8 @@ The requirements for deployment are in: https://github.com/jonimoreira/B2SHARE-F
 To start the API: `gunicorn proxy.app:api`
 
 ## Validation
-Performance analysis of the total transaction time to access a resource, comparing: 
-
-(A) access B2SHARE-FAIR REST API resource x (B) access equivalent (mapped) BS2SHARE REST API resource
+Performance analysis of the total transaction time to access a resource, comparing the method call GET: 
+(A) B2SHARE-FAIR REST API resource x (B) BS2SHARE REST API resource (equivalent/mapped) 
 
 1. (A) '/fdp/' ==> (B) '/api/'
 2. (A) '/catalogs/' ==> (B) '/communities/'
@@ -110,7 +109,7 @@ Performance analysis of the total transaction time to access a resource, compari
 7. (A) '/distributions/{_id}' ==> (B) '/files/{_id}'
 
 Test cases compute the total time to access the resource 1000 times (consecutively):
-1. One test case
+1. One test case executing 10 calls for {10, 20, 30, 40, 50, 100} times. 
 2. One test case
 3. Five test cases: five communities pre-selected (list) 
 4. One test case
@@ -127,7 +126,12 @@ Test data (input):
 6. <URL in GitHub for communities pre-selected or here?> 
 7. <URL in GitHub for communities pre-selected or here?> 
 
-Results (total transaction time of FDP overhead):
+Results - total transaction time of FDP overhead:
+(I) Test environment 
+* Test scripts: local VM Ubuntu 16, 4GB memory, 1 CPU, 64-bit
+* B2SHARE-FAIR API: same above (together)
+* B2SHARE API: https://trng-b2share.eudat.eu/
+
 1. (A) XXms ==> (B) YYms, difference = 
 2. 
 10 calls x 10 times: difference = 6.13%, 3 anomalies
@@ -141,6 +145,8 @@ Results (total transaction time of FDP overhead):
 7. Average: (A) XXms ==> (B) YYms, difference = 
 
 <add bar graph: x = #test case; y = XXms; bar 1 (A), bar 2 (B)
+
+**Obs.:** a threat to this validation observed in this scenario, which probably affected the results (for worst), is that both B2SHARE-FAIR REST API and the tests scripts were executed together in the same environment (VM described above).
 
 ## Conclusions and outcomes
 
