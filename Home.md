@@ -107,23 +107,25 @@ Performance analysis of the total transaction time to access a resource, compari
 6. (A) '/datasets/{_qs}' ==> (B) '/records/{_qs}'
 7. (A) '/distributions/{_id}' ==> (B) '/files/{_id}'
 
->> Test cases compute the total time to access the resource 1000 times (consecutively):
+
+> > Test cases compute the total time to access the resource 1000 times (consecutively):
 1. One test case executing 10 calls for {10, 20, 30, 40, 50, 100} times. 
 2. One test case executing 10 calls for {10, 20, 30, 40, 50, 100} times. 
-3. Five test cases: five communities pre-selected (list) 
-4. One test case
+3. Five test cases executing 10 calls for {10, 50, 100}: five communities pre-selected (list) 
+4. One test case executing 10 calls for {10, 20, 30, 40, 50, 100} times.
 5. Ten test cases: ten records pre-selected, varying the number of files and metadata descriptions
 6. Two test cases: two query strings pre-selected
 7. Ten test cases: ten files (buckets) pre-selected, varying the number of contents (versions)
 
->> Test data (input):
+
+> > Test data (input):
 1. NA
 2. NA
 3. IDs: {c4234f93-da96-4d2f-a2c8-fa83d0775212, 99916f6f-9a2c-4feb-a342-6552ac7f1529, 0afede87-2bf2-4d89-867e-d2ee57251c62, 94a9567e-2fba-4677-8fde-a8b68bdb63e8, b344f92a-cd0e-4e4c-aa09-28b5f95f7e41 } 
 4. NA
 5. IDs: {7547be3d2e93445783c4d343e6cdd1c0, a11736ab1b174028a1bbedea63e84411, ea735c4786f24ad4974fd7a58a7edc41, 3cb79e246ee34b3e9faaa3408feaf89e, 277e0971184242b1a80f4182e2f18aca, b2246d077d3e4d9396a47393eb3ff952, ad7cb0926f234428a850164e569e8162, d3f5b834ce404c2db22e071f2a2b7c77, 7ab78a953116446a9a18d45f42ba86ef, 79e55266573546238e4c80e5233c2f68 }
 6. QSs: { "?page=2&size=10&sort=mostrecent&q=test", "?page=1&size=10&sort=mostrecent&q=community:99916f6f-9a2c-4feb-a342-6552ac7f1529" }
-7. <URL in GitHub for communities pre-selected or here?> 
+7. ID: c89a695c-f4c7-4ee5-a4b0-eda2f79dbdd9 
 
 ### Results - total transaction time of FDP overhead:
 
@@ -133,7 +135,7 @@ Performance analysis of the total transaction time to access a resource, compari
 * B2SHARE API: https://trng-b2share.eudat.eu/
 
 1. Min: 7.34%  |  Max: 11.71%
-2. Min: 35.61%  |  Max: 11.71%
+2. Min: 35.61%  |  Max: 42.35%
 3. Average: (A) XXms ==> (B) YYms, difference = 
 4. (A) XXms ==> (B) YYms, difference = 
 5. Average: (A) XXms ==> (B) YYms, difference = 
