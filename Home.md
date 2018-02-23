@@ -148,6 +148,16 @@ Performance analysis of the total transaction time to access a resource, compari
 
 ## Conclusions and outcomes
 
+The POC validated the efficacy of the approach, demonstrating how to enable B2SHARE data repository to be compliant with the FDP specification. Each requirement was addressed: 
+R1. Develop “non-intrusive” solution (decoupled to B2SHARE): use B2SHARE REST API to access data.
+> > No changes in B2SHARE code and/or data insertion were necessary. The REST APIs accomplished their role on enabling the integration of B2SHARE with B2SHARE-FAIR in a decoupled manner, following SOA 2.0 principles. 
+
+R2. Improve semantic interoperability of B2SHARE: enable B2SHARE REST API to provide semantic data (annotated).
+> > The POC showed how data stored in B2SHARE can be annotated with metadata from diverse ontologies guided by the FDP specification and the creation of the B2SHARE ontology. Furthermore, the implementation of the REST API providing data following the JSON-LD syntax could enable the serialization of these ontologies (RDF). 
+
+R3. Identify mappings between B2SHARE and FDP: align B2SHARE terminology with FDP metadata layers.
+> > The solution was inspired in the approaches of MDE transformation and semantic translation, which enable mappings between data representations. Therefore, prior knowledge in these researches supported the identification of mappings between B2SHARE REST API and FDP.  
+
 Among the open issues discovered as outcome of this POC, we highlight:
 *(1) Adopt a methodology to create the translations for the root and community schemas, i.e. for each metadata of the record level (FDP dataset):
 *(a) Check FDP specification for an equivalent metadata;
