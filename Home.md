@@ -105,10 +105,12 @@ The functional validation was done by making a call to each endpoint considering
 https://trng-b2share.eudat.eu/api/
 
 B2SHARE-FAIR REST API functional tests and result:
+
+**1. FDP (level 1): data repository**
 http://localhost:8000/fdp/
 
 
-{
+"fdp": {
 	"r3d:startDate": "01/01/2016",
 	"b2:b2note_url": "https://b2note.bsc.es/interface_main.html",
 	"@context": {
