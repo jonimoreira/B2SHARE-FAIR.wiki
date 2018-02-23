@@ -69,10 +69,10 @@ Although B2SHARE does not provide an ontology, we consider its metadata model as
 ![B2SHARE entities ("concepts")](https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/docs/communication_diagram.png) 
 
 The solution is implemented through GET endpoints, illustrated in figure below. 
->> FDP level 1 (data repository) is implemented through `/fdp/`, which makes synchronous call to `/api/` resource. 
->> FDP level 2 (catalog) is implemented through `/catalogs/`, which makes synchronous call to `/communities/` resource. 
->> FDP level 3 (dataset) is implemented through `/datasets/`, which makes synchronous call to `/records/` resource. 
->> FDP level 4 (distribution) is implemented through `/distributions/`, which makes synchronous call to `/files/` resource.
+- FDP level 1 (data repository) is implemented through `/fdp/`, which makes synchronous call to `/api/` resource. 
+- FDP level 2 (catalog) is implemented through `/catalogs/`, which makes synchronous call to `/communities/` resource. 
+- FDP level 3 (dataset) is implemented through `/datasets/`, which makes synchronous call to `/records/` resource. 
+- FDP level 4 (distribution) is implemented through `/distributions/`, which makes synchronous call to `/files/` resource.
  
 ![B2SHARE entities ("concepts")](https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/docs/components_diagram.png) 
 
@@ -625,6 +625,8 @@ Performance analysis of the total transaction time to access a resource, compari
 5. Min: 14.92%  |  Max: 19.18%
 6. Min: 09.62%  |  Max: 12.03%
 7. Min: 10.33%  |  Max: 14.82%
+
+Raw data in: https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/docs/PerformanceAnalysis.xlsx
 
 **Obs.:** an algorithm of anomalies detection was implemented to remove noisy measurements:
 ```json
