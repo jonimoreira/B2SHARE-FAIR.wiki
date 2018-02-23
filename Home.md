@@ -17,7 +17,7 @@ FDP metadata specification consists of 4 layers of metadata:
 * **L1. Metadata about the data repository**
 * **L2. Metadata about the catalog/groups of datasets**
 * **L3. Metadata about the datasets**
-* **L4. Metadata about the dataset’s distributions**
+* **L4. Metadata about the dataset’s distributions**a
  
 The content of these metadata needs to be stored and, once having the metadata stored, the metadata needs to be exposed also according to FDP specification.
 
@@ -581,7 +581,7 @@ https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/src/fair/tests/data/fdp_
 **Performance analysis:**
 
 Performance analysis of the total transaction time to access a resource, comparing the method call GET: 
-**(A) B2SHARE-FAIR REST API resource x (B) BS2SHARE REST API resource (equivalent/mapped)**
+- **(A) B2SHARE-FAIR REST API resource x (B) BS2SHARE REST API resource (equivalent/mapped)**
 
 1. (A) '/fdp/' ==> (B) '/api/' :`B2SHARE-FAIR/src/proxy/tests/test_webapp.py` 
 2. (A) '/catalogs/' ==> (B) '/communities/' : `B2SHARE-FAIR/src/proxy/tests/test_communities.py`
@@ -628,11 +628,26 @@ Performance analysis of the total transaction time to access a resource, compari
 
 **Obs.:** an algorithm of anomalies detection was implemented to remove noisy measurements:
 
+`
+        std_dev = statistics.stdev(results)
+        mean = statistics.mean(results)
+        anomalies = 0
+        filteredResults = []
+        for result in results:
+            if result > mean + std_dev:
+                anomalies += 1
+            elif result < mean - std_dev:
+                anomalies += 1
+            else:
+                filteredResults.append(result)
+`
+
+
 The test rounds had the variables: 
-*numCalls = number of synchronous calls
-*numCallsBlocks = each numCalls calls were executed by this number of blocks
-*difference = % of the overhead comparing B2SHARE-FAIR with B2SHARE 
-*anomalies = number of anomalies found within numCallsBlocks blocks  
+* numCalls = number of synchronous calls
+* numCallsBlocks = each numCalls calls were executed by this number of blocks
+* difference = % of the overhead comparing B2SHARE-FAIR with B2SHARE 
+* anomalies = number of anomalies found within numCallsBlocks blocks  
 
 **Obs.:** a threat to this validation observed in this scenario, which probably affected the results (for worst), is that both B2SHARE-FAIR REST API and the tests scripts were executed together in the same environment (VM described above).
 
