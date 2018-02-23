@@ -708,30 +708,540 @@ https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/src/fair/tests/data/fdp_
 http://localhost:8000/catalogs/c4234f93-da96-4d2f-a2c8-fa83d0775212
 
 ```json
-https://raw.githubusercontent.com/jonimoreira/B2SHARE-FAIR/master/src/fair/tests/data/fdp_l2_catalog_c4234f93-da96-4d2f-a2c8-fa83d0775212.json
+{
+	"@id": "https://trng-b2share.eudat.eu/api/communities/c4234f93-da96-4d2f-a2c8-fa83d0775212",
+	"foaf:logo": "/img/communities/aalto.jpg",
+	"dct:description": "Aalto University",
+	"@context": {
+		"b2": "https://b2share.eudat.eu/ontology/b2share/",
+		"foaf": "http://xmlns.com/foaf/",
+		"dcat": "http://www.w3.org/ns/dcat#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+		"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+		"owl": "http://www.w3.org/2002/07/owl#",
+		"dct": "http://purl.org/dc/terms/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"pro": "http://purl.org/spar/pro/"
+	},
+	"b2:publication_workflow": "direct_publish",
+	"dct:identifier": "c4234f93-da96-4d2f-a2c8-fa83d0775212",
+	"dct:modified": "Wed, 21 Dec 2016 08:57:40 GMT",
+	"@type": "dcat:Catalog",
+	"b2:MemberRole": {
+		"dct:description": "Member role of the community \"Aalto\"",
+		"@id": "com:c4234f93da964d2fa2c8fa83d0775212:member",
+		"@type": "pro:PublishingRole",
+		"dct:identifier": 2,
+		"dct:title": "com:c4234f93da964d2fa2c8fa83d0775212:member"
+	},
+	"dct:title": "Aalto",
+	"b2:restricted_submission": true,
+	"b2:AdminRole": {
+		"dct:description": "Admin role of the community \"Aalto\"",
+		"@id": "com:c4234f93da964d2fa2c8fa83d0775212:admin",
+		"@type": "pro:PublishingRole",
+		"dct:identifier": 1,
+		"dct:title": "com:c4234f93da964d2fa2c8fa83d0775212:admin"
+	},
+	"dct:issued": "Wed, 21 Dec 2016 08:57:40 GMT"
+}
 ```
-
+https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/src/fair/tests/data/fdp_l2_catalog_c4234f93-da96-4d2f-a2c8-fa83d0775212.json
 
 **4. Datasets (level 3): datasets with query string**
 http://localhost:8000/datasets/?page=1&q=test&size=10&sort=mostrecent&community:c4234f93-da96-4d2f-a2c8-fa83d0775212
 
 ```json
-
+[
+	{
+		"dct:identifier": "dataRecord",
+		"dct:issued": "2018-02-21T09:03:06.085923+00:00",
+		"@id": "https://trng-b2share.eudat.eu/api/records/5357770a5412453785fff358596a47c4",
+		"dct:modified": "2018-02-21T09:03:06.085932+00:00",
+		"b2:hasDistributionsLink": "https://trng-b2share.eudat.eu/api/files/ea76492d-c113-4e15-a232-7415affb9dfc",
+		"b2:hasDistributions": [
+			{
+				"dcat:distribution": "29f558ca-bffa-4be8-bf03-5e0ce405f48d"
+			},
+			{
+				"dcat:distribution": "c07ad375-dee8-4859-86a4-c5ecbb272d00"
+			}
+		],
+		"b2:hasThemes": [],
+		"@type": "dcat:Dataset",
+		"b2:hasCommunity": "e9b9792e-79fb-4b07-b6b4-b9c2bd06d095",
+		"b2:hasDescriptions": [],
+		"@context": {
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"dct": "http://purl.org/dc/terms/",
+			"foaf": "http://xmlns.com/foaf/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dcat": "http://www.w3.org/ns/dcat/"
+		}
+	},
+	{
+		"dct:identifier": "dataRecord",
+		"dct:issued": "2018-02-21T09:00:43.616327+00:00",
+		"@id": "https://trng-b2share.eudat.eu/api/records/73fdfca7f0fb4257a394e6a5ce1ab553",
+		"dct:modified": "2018-02-21T09:00:43.616336+00:00",
+		"b2:hasDistributionsLink": "https://trng-b2share.eudat.eu/api/files/be2e5420-204b-4498-bb89-014a19b03a9d",
+		"b2:hasDistributions": {
+			"dcat:distribution": "c4c701c7-dca9-48be-8e8c-de9813498ba1"
+		},
+		"b2:hasThemes": [],
+		"@type": "dcat:Dataset",
+		"b2:hasCommunity": "e9b9792e-79fb-4b07-b6b4-b9c2bd06d095",
+		"b2:hasDescriptions": [],
+		"@context": {
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"dct": "http://purl.org/dc/terms/",
+			"foaf": "http://xmlns.com/foaf/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dcat": "http://www.w3.org/ns/dcat/"
+		}
+	},
+	{
+		"dct:modified": "2018-02-20T13:58:27.115806+00:00",
+		"b2:hasDistributionsLink": "https://trng-b2share.eudat.eu/api/files/3172cf1b-e4fb-42db-82c4-ea5aa04c84c2",
+		"dct:license": "Creative Commons Attribution-NoDerivs (CC-BY-ND)",
+		"@id": "https://trng-b2share.eudat.eu/api/records/1de2fed054f14efcbb1a9d68ef4e1878",
+		"b2:hasDescriptions": {
+			"dct:description": "landcover data for EMEP. Test files."
+		},
+		"dct:identifier": "dataRecord",
+		"dct:issued": "2018-02-20T13:58:27.115798+00:00",
+		"@type": "dcat:Dataset",
+		"b2:hasThemes": {
+			"dcat:theme": "EMEP"
+		},
+		"b2:hasDistributions": [
+			{
+				"dcat:distribution": "4665e237-0736-4753-a741-d6021aca646b"
+			},
+			{
+				"dcat:distribution": "c1eaf59c-b6ee-4347-8fd4-d46e0a80b809"
+			},
+			{
+				"dcat:distribution": "881e8d8a-ece5-4d28-bb5a-0f3f28a0e189"
+			},
+			{
+				"dcat:distribution": "5b2bb25f-fe63-4b7e-b687-a1d44e1628d3"
+			}
+		],
+		"b2:hasCommunity": "e9b9792e-79fb-4b07-b6b4-b9c2bd06d095",
+		"@context": {
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"dct": "http://purl.org/dc/terms/",
+			"foaf": "http://xmlns.com/foaf/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dcat": "http://www.w3.org/ns/dcat/"
+		}
+	},
+	{
+		"dct:identifier": "dataRecord",
+		"dct:issued": "2018-02-20T09:36:04.458381+00:00",
+		"@id": "https://trng-b2share.eudat.eu/api/records/b858d32145874c3dbb43e181b5001dd5",
+		"dct:modified": "2018-02-20T09:36:04.458390+00:00",
+		"b2:hasDistributionsLink": "https://trng-b2share.eudat.eu/api/files/02af7600-a8da-4c51-b756-93e177d34848",
+		"b2:hasDistributions": {
+			"dcat:distribution": "74187ac4-7b69-4521-a63c-622d9f585661"
+		},
+		"b2:hasThemes": [],
+		"@type": "dcat:Dataset",
+		"b2:hasCommunity": "d952913c-451e-4b5c-817e-d578dc8a4469",
+		"b2:hasDescriptions": {
+			"dct:description": "test"
+		},
+		"@context": {
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"dct": "http://purl.org/dc/terms/",
+			"foaf": "http://xmlns.com/foaf/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dcat": "http://www.w3.org/ns/dcat/"
+		}
+	},
+	{
+		"dct:modified": "2018-01-31T16:15:15.079763+00:00",
+		"b2:hasDistributionsLink": "https://trng-b2share.eudat.eu/api/files/72d97295-d724-4155-b985-991bfeb8bbc0",
+		"dct:license": "Creative Commons Attribution-NonCommercial-ShareAlike (CC-BY-NC-SA)",
+		"@id": "https://trng-b2share.eudat.eu/api/records/c9bef98b25d04b1487924c2a66ff167d",
+		"b2:hasDescriptions": {
+			"dct:description": "Some descriptions"
+		},
+		"dct:identifier": "dataRecord",
+		"dct:issued": "2018-01-31T16:15:15.079753+00:00",
+		"@type": "dcat:Dataset",
+		"b2:hasThemes": {
+			"dcat:theme": "thermoconvection"
+		},
+		"b2:hasDistributions": [
+			{
+				"dcat:distribution": "1148097a-eb6a-4096-a0ac-fc0286fe498f"
+			},
+			{
+				"dcat:distribution": "9f9cf9eb-a2ee-4a64-ab97-21c23db8501e"
+			}
+		],
+		"b2:hasCommunity": "e9b9792e-79fb-4b07-b6b4-b9c2bd06d095",
+		"@context": {
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"dct": "http://purl.org/dc/terms/",
+			"foaf": "http://xmlns.com/foaf/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dcat": "http://www.w3.org/ns/dcat/"
+		}
+	},
+	{
+		"dct:modified": "2018-01-30T16:51:08.668561+00:00",
+		"b2:hasDistributionsLink": "https://trng-b2share.eudat.eu/api/files/a9add258-4f55-47a0-bce1-28dd4452ab79",
+		"dct:license": "Creative Commons Attribution-NonCommercial-ShareAlike (CC-BY-NC-SA)",
+		"@id": "https://trng-b2share.eudat.eu/api/records/616fe20b23d34a51ba8f88a672eb334f",
+		"b2:hasDescriptions": {
+			"dct:description": "B2 Services suite diagram"
+		},
+		"dct:identifier": "dataRecord",
+		"dct:issued": "2018-01-30T16:51:08.668552+00:00",
+		"@type": "dcat:Dataset",
+		"b2:hasThemes": [],
+		"b2:hasDistributions": [
+			{
+				"dcat:distribution": "d96cc6fc-c5f2-4a72-8d95-ac05dcd6022d"
+			},
+			{
+				"dcat:distribution": "0939afdf-ba9e-4745-8afc-f85b240bd351"
+			}
+		],
+		"b2:hasCommunity": "e9b9792e-79fb-4b07-b6b4-b9c2bd06d095",
+		"@context": {
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"dct": "http://purl.org/dc/terms/",
+			"foaf": "http://xmlns.com/foaf/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dcat": "http://www.w3.org/ns/dcat/"
+		}
+	},
+	{
+		"dct:publisher": "http://dendro.fe.up.pt",
+		"dct:modified": "2018-01-29T11:26:42.092962+00:00",
+		"b2:hasDistributionsLink": "https://trng-b2share.eudat.eu/api/files/14402411-2e57-4d91-9cce-d1d0422b26c2",
+		"@id": "https://trng-b2share.eudat.eu/api/records/f27bcf0813c74d74add2cb0bc114526f",
+		"b2:hasDescriptions": {
+			"dct:description": "a description here"
+		},
+		"dct:identifier": "dataRecord",
+		"dct:issued": "2018-01-29T11:26:42.092951+00:00",
+		"@type": "dcat:Dataset",
+		"dct:language": "en",
+		"b2:hasThemes": [],
+		"b2:hasDistributions": [
+			{
+				"dcat:distribution": "79a71902-f559-49d6-9093-69cabdfba80b"
+			},
+			{
+				"dcat:distribution": "74c62cfb-3700-4050-8d24-b94c44973eb9"
+			},
+			{
+				"dcat:distribution": "18cb19e8-6d57-4fb4-8ac3-e969c6a80cd2"
+			},
+			{
+				"dcat:distribution": "bd752617-ecc5-40b9-87a2-9d2acb99754a"
+			},
+			{
+				"dcat:distribution": "acfcb70c-493c-474c-ae4a-b340e3c9b28a"
+			}
+		],
+		"b2:hasCommunity": "e9b9792e-79fb-4b07-b6b4-b9c2bd06d095",
+		"@context": {
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"dct": "http://purl.org/dc/terms/",
+			"foaf": "http://xmlns.com/foaf/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dcat": "http://www.w3.org/ns/dcat/"
+		}
+	},
+	{
+		"dct:identifier": "dataRecord",
+		"dct:issued": "2018-01-24T12:03:39.776646+00:00",
+		"@id": "https://trng-b2share.eudat.eu/api/records/a2d05b21992647b3b595c1e0c1a96294",
+		"dct:modified": "2018-01-24T12:03:39.776655+00:00",
+		"b2:hasDistributionsLink": "https://trng-b2share.eudat.eu/api/files/f57d5548-02d3-4d97-8b00-155f34296914",
+		"b2:hasDistributions": [
+			{
+				"dcat:distribution": "2ebca57a-ff48-4741-bad7-b767aa02611b"
+			},
+			{
+				"dcat:distribution": "781953f6-1308-4dd1-9d8d-dfd3d19fb0fa"
+			}
+		],
+		"b2:hasThemes": [],
+		"@type": "dcat:Dataset",
+		"b2:hasCommunity": "99916f6f-9a2c-4feb-a342-6552ac7f1529",
+		"b2:hasDescriptions": {
+			"dct:description": "some description"
+		},
+		"@context": {
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"dct": "http://purl.org/dc/terms/",
+			"foaf": "http://xmlns.com/foaf/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dcat": "http://www.w3.org/ns/dcat/"
+		}
+	},
+	{
+		"dct:identifier": "dataRecord",
+		"dct:issued": "2018-01-24T11:07:26.675686+00:00",
+		"@id": "https://trng-b2share.eudat.eu/api/records/333fdcf65dcc48bdafbe59154b1f0122",
+		"dct:modified": "2018-01-24T11:07:26.675695+00:00",
+		"b2:hasDistributionsLink": "https://trng-b2share.eudat.eu/api/files/c458cd2e-76e5-42e9-83b5-5a799c1222ab",
+		"b2:hasDistributions": {
+			"dcat:distribution": "fab5d1cd-ae69-45d5-95cc-b7c552156043"
+		},
+		"b2:hasThemes": [],
+		"@type": "dcat:Dataset",
+		"b2:hasCommunity": "99916f6f-9a2c-4feb-a342-6552ac7f1529",
+		"b2:hasDescriptions": [],
+		"@context": {
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"dct": "http://purl.org/dc/terms/",
+			"foaf": "http://xmlns.com/foaf/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dcat": "http://www.w3.org/ns/dcat/"
+		}
+	},
+	{
+		"dct:publisher": "http://dendro.fe.up.pt",
+		"dct:modified": "2018-01-23T19:49:02.153835+00:00",
+		"b2:hasDistributionsLink": "https://trng-b2share.eudat.eu/api/files/1fd8c90f-5183-44bf-89b1-d6560113e54f",
+		"@id": "https://trng-b2share.eudat.eu/api/records/b7f0ed72775b4e8ba0192e01b35ae2eb",
+		"b2:hasDescriptions": {
+			"dct:description": "a description "
+		},
+		"dct:identifier": "dataRecord",
+		"dct:issued": "2018-01-23T19:49:02.153824+00:00",
+		"@type": "dcat:Dataset",
+		"dct:language": "en",
+		"b2:hasThemes": [],
+		"b2:hasDistributions": [
+			{
+				"dcat:distribution": "337a8a58-cdde-420a-bd7d-6d605467bce5"
+			},
+			{
+				"dcat:distribution": "0f91e91f-cae2-4d1c-83b3-83b6ed5d8134"
+			},
+			{
+				"dcat:distribution": "6edea80c-3c3e-40fd-9ce5-b0d7f89b0fa0"
+			},
+			{
+				"dcat:distribution": "efd6de30-eadb-4d48-ae12-0c8fe1ea51b9"
+			}
+		],
+		"b2:hasCommunity": "e9b9792e-79fb-4b07-b6b4-b9c2bd06d095",
+		"@context": {
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"dct": "http://purl.org/dc/terms/",
+			"foaf": "http://xmlns.com/foaf/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dcat": "http://www.w3.org/ns/dcat/"
+		}
+	}
+]
 ```
+https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/src/fair/tests/data/fdp_l3_datasets_querystring_test_page_1_size_10.json
 
 **5. Datasets (level 3): dataset**
 http://localhost:8000/datasets/1de2fed054f14efcbb1a9d68ef4e1878
 
 ```json
-
+{
+	"dct:modified": "2018-02-20T13:58:27.115806+00:00",
+	"b2:hasDistributionsLink": "https://trng-b2share.eudat.eu/api/files/3172cf1b-e4fb-42db-82c4-ea5aa04c84c2",
+	"dct:license": "Creative Commons Attribution-NoDerivs (CC-BY-ND)",
+	"@id": "https://trng-b2share.eudat.eu/api/records/1de2fed054f14efcbb1a9d68ef4e1878",
+	"b2:hasDescriptions": {
+		"dct:description": "landcover data for EMEP. Test files."
+	},
+	"dct:identifier": "dataRecord",
+	"dct:issued": "2018-02-20T13:58:27.115798+00:00",
+	"@type": "dcat:Dataset",
+	"b2:hasThemes": {
+		"dcat:theme": "EMEP"
+	},
+	"b2:hasDistributions": [
+		{
+			"dcat:distribution": "4665e237-0736-4753-a741-d6021aca646b"
+		},
+		{
+			"dcat:distribution": "c1eaf59c-b6ee-4347-8fd4-d46e0a80b809"
+		},
+		{
+			"dcat:distribution": "881e8d8a-ece5-4d28-bb5a-0f3f28a0e189"
+		},
+		{
+			"dcat:distribution": "5b2bb25f-fe63-4b7e-b687-a1d44e1628d3"
+		}
+	],
+	"b2:hasCommunity": "e9b9792e-79fb-4b07-b6b4-b9c2bd06d095",
+	"@context": {
+		"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"dct": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/",
+		"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"b2": "https://b2share.eudat.eu/ontology/b2share/",
+		"owl": "http://www.w3.org/2002/07/owl#",
+		"dcat": "http://www.w3.org/ns/dcat/"
+	}
+}
 ```
+https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/src/fair/tests/data/fdp_l3_dataset_1de2fed054f14efcbb1a9d68ef4e1878.json
 
-**6. Distributions (level 4): distributions (versions of a file) **
+**6. Distributions (level 4): distributions (versions of a file)**
 http://localhost:8000/distributions/3172cf1b-e4fb-42db-82c4-ea5aa04c84c2
 
 ```json
-
+[
+	{
+		"dct:issued": "2018-02-20T13:58:27.035754+00:00",
+		"@type": "dcat:Distribution",
+		"dct:hasVersion": "4665e237-0736-4753-a741-d6021aca646b",
+		"dct:title": "emepGLC01.nc",
+		"dct:modified": "2018-02-20T13:58:27.040867+00:00",
+		"@id": "https://trng-b2share.eudat.eu/api/files/3172cf1b-e4fb-42db-82c4-ea5aa04c84c2/emepGLC01.nc",
+		"dct:versionOf": "https://trng-b2share.eudat.eu/api/files/3172cf1b-e4fb-42db-82c4-ea5aa04c84c2",
+		"@context": {
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"dct": "http://purl.org/dc/terms/",
+			"foaf": "http://xmlns.com/foaf/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dcat": "http://www.w3.org/ns/dcat#"
+		}
+	},
+	{
+		"dct:issued": "2018-02-20T13:58:27.047180+00:00",
+		"@type": "dcat:Distribution",
+		"dct:hasVersion": "c1eaf59c-b6ee-4347-8fd4-d46e0a80b809",
+		"dct:title": "glc2000xCLMf18.nc",
+		"dct:modified": "2018-02-20T13:58:27.052225+00:00",
+		"@id": "https://trng-b2share.eudat.eu/api/files/3172cf1b-e4fb-42db-82c4-ea5aa04c84c2/glc2000xCLMf18.nc",
+		"dct:versionOf": "https://trng-b2share.eudat.eu/api/files/3172cf1b-e4fb-42db-82c4-ea5aa04c84c2",
+		"@context": {
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"dct": "http://purl.org/dc/terms/",
+			"foaf": "http://xmlns.com/foaf/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dcat": "http://www.w3.org/ns/dcat#"
+		}
+	},
+	{
+		"dct:issued": "2018-02-20T13:58:27.058480+00:00",
+		"@type": "dcat:Distribution",
+		"dct:hasVersion": "881e8d8a-ece5-4d28-bb5a-0f3f28a0e189",
+		"dct:title": "glcSimple01degF18.nc",
+		"dct:modified": "2018-02-20T13:58:27.063534+00:00",
+		"@id": "https://trng-b2share.eudat.eu/api/files/3172cf1b-e4fb-42db-82c4-ea5aa04c84c2/glcSimple01degF18.nc",
+		"dct:versionOf": "https://trng-b2share.eudat.eu/api/files/3172cf1b-e4fb-42db-82c4-ea5aa04c84c2",
+		"@context": {
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"dct": "http://purl.org/dc/terms/",
+			"foaf": "http://xmlns.com/foaf/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dcat": "http://www.w3.org/ns/dcat#"
+		}
+	},
+	{
+		"dct:issued": "2018-02-20T13:58:27.069858+00:00",
+		"@type": "dcat:Distribution",
+		"dct:hasVersion": "5b2bb25f-fe63-4b7e-b687-a1d44e1628d3",
+		"dct:title": "NCDUMP.emepGLC01",
+		"dct:modified": "2018-02-20T13:58:27.074953+00:00",
+		"@id": "https://trng-b2share.eudat.eu/api/files/3172cf1b-e4fb-42db-82c4-ea5aa04c84c2/NCDUMP.emepGLC01",
+		"dct:versionOf": "https://trng-b2share.eudat.eu/api/files/3172cf1b-e4fb-42db-82c4-ea5aa04c84c2",
+		"@context": {
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"dct": "http://purl.org/dc/terms/",
+			"foaf": "http://xmlns.com/foaf/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dcat": "http://www.w3.org/ns/dcat#"
+		}
+	}
+]
 ```
+https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/src/fair/tests/data/fdp_l4_distributions_3172cf1b-e4fb-42db-82c4-ea5aa04c84c2.json
+
 
 **Performance analysis:**
 
