@@ -96,6 +96,19 @@ The requirements for deployment are in: https://github.com/jonimoreira/B2SHARE-F
 To start the API: `gunicorn proxy.app:api`
 
 ## Validation
+
+The functional validation was done by making a call to each endpoint considering data test from the B2SHARE test environment (data available on 23-02-2018):
+https://trng-b2share.eudat.eu/api/
+
+B2SHARE-FAIR REST API functional tests and result:
+http://localhost:8000/fdp/
+http://localhost:8000/catalogs/
+http://localhost:8000/catalogs/c4234f93-da96-4d2f-a2c8-fa83d0775212
+http://localhost:8000/datasets/?page=1&q=test&size=10&sort=mostrecent&community:c4234f93-da96-4d2f-a2c8-fa83d0775212
+http://localhost:8000/datasets/1de2fed054f14efcbb1a9d68ef4e1878
+http://localhost:8000/distributions/3172cf1b-e4fb-42db-82c4-ea5aa04c84c2
+
+
 Performance analysis of the total transaction time to access a resource, comparing the method call GET: 
 **(A) B2SHARE-FAIR REST API resource x (B) BS2SHARE REST API resource (equivalent/mapped) **
 
