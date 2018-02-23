@@ -110,42 +110,42 @@ B2SHARE-FAIR REST API functional tests and result:
 http://localhost:8000/fdp/
 
 
-"fdp": {
-	"r3d:startDate": "01/01/2016",
-	"b2:b2note_url": "https://b2note.bsc.es/interface_main.html",
-	"@context": {
-		"r3d": "http://www.re3data.org/schema/3-0/",
-		"foaf": "http://xmlns.com/foaf/",
-		"dcat": "http://www.w3.org/ns/dcat#",
-		"rdfs": "http://www.w3.org/2000/01/rdf-schema/",
-		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
-		"lang": "http://id.loc.gov/vocabulary/iso639-1/",
-		"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o/",
-		"owl": "http://www.w3.org/2002/07/owl#",
-		"b2": "https://b2share.eudat.eu/ontology/b2share/",
-		"xsd": "http://www.w3.org/2001/XMLSchema#",
-		"dct": "http://purl.org/dc/terms/"
-	},
-	"@type": "r3d:Repository",
-	"r3d:repositoryIdentifier": "https://trng-b2share.eudat.eu/fdp-repositoryID",
-	"dct:publisher": "SURFsara",
-	"b2:b2access_registration_link": "https://b2access.eudat.eu/",
-	"b2:site_function": "trng",
-	"b2:terms_of_use_link": "http://hdl.handle.net/11304/e43b2e3f-83c5-4e3f-b8b7-18d38d37a6cd",
-	"@id": "https://trng-b2share.eudat.eu/",
-	"dct:hasVersion": "2.1.1",
-	"r3d:institution": "SURFsara",
-	"r3d:institutionCountry": "The Netherlands",
-	"dct:description": "The EUDAT B2SHARE data repository as a web application",
-	"fdp:metadataIssued": "01/01/2016",
-	"b2:training_site_link": "",
-	"dct:identifier": "https://trng-b2share.eudat.eu/",
-	"fdp:metadataModified": "23/02/2018",
-	"fdp:metadataIdentifier": "https://trng-b2share.eudat.eu/fdp-metadataID",
-	"dct:title": "EUDAT B2SHARE data repository",
-	"r3d:lastUpdate": "23/02/2018",
-	"rdfs:label": "EUDAT B2SHARE data repository"
-}
+
+`	"r3d:startDate": "01/01/2016",`
+	`"b2:b2note_url": "https://b2note.bsc.es/interface_main.html",`
+	`"@context": {`
+		`"r3d": "http://www.re3data.org/schema/3-0/",`
+		`"foaf": "http://xmlns.com/foaf/",`
+		`"dcat": "http://www.w3.org/ns/dcat#",`
+		`"rdfs": "http://www.w3.org/2000/01/rdf-schema/",`
+		`"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",`
+		`"lang": "http://id.loc.gov/vocabulary/iso639-1/",`
+		`"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o/",`
+		`"owl": "http://www.w3.org/2002/07/owl#",`
+		`"b2": "https://b2share.eudat.eu/ontology/b2share/",`
+		`"xsd": "http://www.w3.org/2001/XMLSchema#",`
+		`"dct": "http://purl.org/dc/terms/"`
+	`},`
+	`"@type": "r3d:Repository",`
+	`"r3d:repositoryIdentifier": "https://trng-b2share.eudat.eu/fdp-repositoryID",`
+	`"dct:publisher": "SURFsara",`
+	`"b2:b2access_registration_link": "https://b2access.eudat.eu/",`
+	`"b2:site_function": "trng",`
+	`"b2:terms_of_use_link": "http://hdl.handle.net/11304/e43b2e3f-83c5-4e3f-b8b7-18d38d37a6cd",`
+	`"@id": "https://trng-b2share.eudat.eu/",`
+	`"dct:hasVersion": "2.1.1",`
+	`"r3d:institution": "SURFsara",`
+	`"r3d:institutionCountry": "The Netherlands",`
+	`"dct:description": "The EUDAT B2SHARE data repository as a web application",`
+	`"fdp:metadataIssued": "01/01/2016",`
+	`"b2:training_site_link": "",`
+	`"dct:identifier": "https://trng-b2share.eudat.eu/",`
+	`"fdp:metadataModified": "23/02/2018",`
+	`"fdp:metadataIdentifier": "https://trng-b2share.eudat.eu/fdp-metadataID",`
+	`"dct:title": "EUDAT B2SHARE data repository",`
+	`"r3d:lastUpdate": "23/02/2018",`
+	`"rdfs:label": "EUDAT B2SHARE data repository"`
+
 
 
 https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/src/fair/tests/data/fdp_l1_fdp.json
