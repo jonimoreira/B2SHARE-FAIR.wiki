@@ -644,9 +644,9 @@ Performance analysis of the total transaction time to access a resource, compari
 
 The test rounds had the variables: 
 * `numCalls`= number of synchronous calls
-* `numCallsBlocks` = each numCalls calls were executed by this number of blocks
+* `numCallsBlocks` = each `numCalls` calls were executed by this number of blocks
 * `difference` = % of the overhead comparing B2SHARE-FAIR with B2SHARE 
-* `anomalies` = number of anomalies found within numCallsBlocks blocks  
+* `anomalies` = number of anomalies found within `numCallsBlocks` blocks  
 
 **Obs.:** a threat to this validation observed in this scenario, which probably affected the results (for worst), is that both B2SHARE-FAIR REST API and the tests scripts were executed together in the same environment (VM described above).
 
@@ -660,17 +660,17 @@ The POC showed the efficacy of the approach, demonstrating how to enable B2SHARE
 **R2. Improve semantic interoperability of B2SHARE** 
 > > The POC showed how data stored in B2SHARE can be annotated with metadata from diverse ontologies guided by the FDP specification and the creation of the B2SHARE ontology. Furthermore, the implementation of the REST API providing data following the JSON-LD syntax could enable the serialization of these ontologies (RDF). 
 
-**R3. Identify mappings between B2SHARE and FDP **
+**R3. Identify mappings between B2SHARE and FDP**
 > > The solution was inspired in the approaches of MDE transformation and semantic translation, which enable mappings between data representations. Therefore, prior knowledge in these researches supported the identification of mappings between B2SHARE REST API and FDP.  
 
 The POC validation showed that the automatic translations could produce the desired results in terms of compliance with FDP specification. Results show that all metadata used by B2SHARE-FAIR follow the metadata of the FDP layers, metadata from other existing ontologies (e.g. PRO) and the B2SHARE ontology. Furthermore, the performance analysis illustrated a worst scenario where the test scripts and B2SHARE-FAIR REST run in parallel (concurring resources) in a basic and powerless VM. Even so, the results showed that this solution can provide an adequate performance, where the smaller overhead was measured as 6.13% and the higher overhead was measured as 42.35%. We believe that the overhead caused by the proxy is due to (1) network latency between the servers; and (2) the low capacity of the application server where B2SHARE-FAIR was deployed. Therefore, we believe that this performance can be improved by deployment configurations. 
 
-Among the open issues discovered as outcome of this POC, we highlight:
+Among the open issues identified as outcome of this POC, we highlight:
 1. It is required to adopt a well-established process to manage the translations for the root and community schemas, i.e. for each metadata of the record level (FDP dataset). We believe that a procedure should be implanted, for example:  
-*(a) Check FDP specification for an equivalent metadata;
-*(b) If not found in the FDP spec, search standardized ontologies presenting equivalent metadata and chose one;
-*(c) If not found, then create/extend an ontology with the metadata;
-*(d) Validate the equivalence translation 
+* a. Check FDP specification for an equivalent metadata;
+* b. If not found in the FDP spec, search standardized ontologies presenting equivalent metadata and chose one;
+* c. If not found, then create/extend an ontology with the metadata;
+* d. Validate the equivalence translation 
 
 Example: in the message below, what would be an equivalent metadata for "open_access"? How to find an existing ontology providing an equivalent metadata? 
 
@@ -722,9 +722,9 @@ http://www.openarchives.org/OAI/openarchivesprotocol.html
 Therefore, a semantic mapping should be created and assessed with the communities to determine how the mapping can be configured and adapted. The available B2FIND API can be used to leverage the configuration of the mappings and new metadata ingestion. The publication of the new metadata follows the process: “After the iterated process of adaption and review of the mapping has achieved an agreed state, an initial upload of the mapped records is performed”. 
 
 3. Validate "A" (FAIR), accessibility of sensitive data (e.g. health)
-a. Insert diverse types of data from distinct domains (e.g. e-health, logistics, emergency);
-b. Execute metrics evaluation;
-c. Analyze results and describe open issues that should be addressed.
+* a. Insert diverse types of data from distinct domains (e.g. e-health, logistics, emergency);
+* b. Execute metrics evaluation;
+* c. Analyze results and describe open issues that should be addressed.
 
 4. Discuss an approach to include FDP level 5
 
