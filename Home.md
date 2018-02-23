@@ -595,11 +595,11 @@ Performance analysis of the total transaction time to access a resource, compari
 - Test cases compute the total time to access the resource 1000 times (consecutively):
 1. One test case executing 10 calls for {10, 20, 30, 40, 50, 100} times. 
 2. One test case executing 10 calls for {10, 20, 30, 40, 50, 100} times. 
-3. Five test cases executing 10 calls for {10, 50, 100}: five communities pre-selected (list) 
-4. One test case executing 10 calls for {10, 20, 30, 40, 50, 100} times.
-5. Ten test cases: ten records pre-selected, varying the number of files and metadata descriptions
-6. Two test cases: two query strings pre-selected
-7. Ten test cases: ten files (buckets) pre-selected, varying the number of contents (versions)
+3. Five test cases executing 10 calls for {10, 50, 100} times: five communities pre-selected (list) 
+4. One test case executing 10 calls for {10, 50, 100} times.
+5. Ten test cases executing 10 calls for {10, 50, 100} times: ten records pre-selected, varying the number of files and metadata descriptions.
+6. Two test cases executing 10 calls for {10, 50, 100} times: two query strings pre-selected
+7. Ten test cases executing 10 calls for {10, 50, 100} times: ten files (buckets) pre-selected, varying the number of contents (versions)
 
 
 - Test data (input):
@@ -722,9 +722,9 @@ http://www.openarchives.org/OAI/openarchivesprotocol.html
 Therefore, a semantic mapping should be created and assessed with the communities to determine how the mapping can be configured and adapted. The available B2FIND API can be used to leverage the configuration of the mappings and new metadata ingestion. The publication of the new metadata follows the process: “After the iterated process of adaption and review of the mapping has achieved an agreed state, an initial upload of the mapped records is performed”. 
 
 3. Validate "A" (FAIR), accessibility of sensitive data (e.g. health)
-(a) Insert diverse types of data from distinct domains (e.g. e-health, logistics, emergency);
-(b) Execute metrics evaluation;
-(c) Analyze results and describe open issues that should be addressed.
+a. Insert diverse types of data from distinct domains (e.g. e-health, logistics, emergency);
+b. Execute metrics evaluation;
+c. Analyze results and describe open issues that should be addressed.
 
 4. Discuss an approach to include FDP level 5
 
