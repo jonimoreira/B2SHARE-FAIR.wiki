@@ -580,8 +580,8 @@ https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/src/fair/tests/data/fdp_
 
 **Performance analysis:**
 
-Performance analysis of the total transaction time to access a resource, comparing the method call GET: 
-- **(A) B2SHARE-FAIR REST API resource x (B) BS2SHARE REST API resource (equivalent/mapped)**
+Performance analysis of the total transaction time to access a resource, comparing the method call GET resource (API): 
+- **(A) B2SHARE-FAIR REST x (B) BS2SHARE REST (equivalent/mapped)**
 
 1. (A) '/fdp/' ==> (B) '/api/' :`B2SHARE-FAIR/src/proxy/tests/test_webapp.py` 
 2. (A) '/catalogs/' ==> (B) '/communities/' : `B2SHARE-FAIR/src/proxy/tests/test_communities.py`
@@ -628,7 +628,7 @@ Performance analysis of the total transaction time to access a resource, compari
 
 **Obs.:** an algorithm of anomalies detection was implemented to remove noisy measurements:
 
-`
+```json
         std_dev = statistics.stdev(results)
         mean = statistics.mean(results)
         anomalies = 0
@@ -640,7 +640,7 @@ Performance analysis of the total transaction time to access a resource, compari
                 anomalies += 1
             else:
                 filteredResults.append(result)
-`
+```
 
 
 The test rounds had the variables: 
@@ -667,7 +667,7 @@ The POC showed the efficacy of the approach, demonstrating how to enable B2SHARE
 The POC validation showed that the automatic translations could produce the desired results in terms of compliance with FDP specification. Results show that all metadata used by B2SHARE-FAIR follow the metadata of the FDP layers, metadata from other existing ontologies (e.g. PRO) and the B2SHARE ontology. Furthermore, the performance analysis illustrated a worst scenario where the test scripts and B2SHARE-FAIR REST run in parallel (concurring resources) in a basic and powerless VM. Even so, the results showed that this solution can provide an adequate performance, where the smaller overhead was measured as 6.13% and the higher overhead was measured as XX.XX%. We believe that the overhead caused by the proxy is due to (1) network latency between the servers; and (2) the low capacity of the application server where B2SHARE-FAIR was deployed. Therefore, we believe that this performance can be improved by deployment configurations. 
 
 Among the open issues discovered as outcome of this POC, we highlight:
-*(1) It is required to adopt a well-established process to manage the translations for the root and community schemas, i.e. for each metadata of the record level (FDP dataset). We believe that a procedure should be implanted, for example:  
+1. It is required to adopt a well-established process to manage the translations for the root and community schemas, i.e. for each metadata of the record level (FDP dataset). We believe that a procedure should be implanted, for example:  
 *(a) Check FDP specification for an equivalent metadata;
 *(b) If not found in the FDP spec, search standardized ontologies presenting equivalent metadata and chose one;
 *(c) If not found, then create/extend an ontology with the metadata;
@@ -710,15 +710,28 @@ Example: in the message below, what would be an equivalent metadata for "open_ac
 Obs.1: Ontology-driven conceptual modeling can play a major role in this methodology, especially to support (c).
 Obs.2: The process to change root (generic) and community (custom) metadata schemas in B2SHARE should be aligned with this methodology. Ideally, this process should be merged with this methodology.
 
-* Discuss an approach to include FDP level 5
-* Validate this POC:
-(a) Insert diverse types of data from distinct domains;
-(b) Execute the metrics evaluation;
-(c) Validate accessibility of sensitive data ("A" from FAIR), e.g. patient data;
+2. Validate "F" (FAIR), findability of data (B2FIND): 
+The procedure to publish metadata in B2FIND is in https://eudat.eu/services/userdoc/B2FIND-integration . B2FIND provides joint metadata catalogue and a discovery portal, having the metadata stored through B2SHARE. 
+“B2FIND is open to discuss metadata publishing with interested communities and accompanies participants through the integration process”. 
+The semantic mapping of the harvested metadata uses an elaborate and flexible software stack, which allows clearly formulated and easy implementation of the mapping rules according to your specific needs. 
+Two prerequisites must be fulfilled to publish metadata in the B2FIND catalogue:
+-	A service for providing and transferring the metadata.
+-	The definition of a community specific mapping.
+Providing metadata to B2FIND: OAI-PMH protocol 
+http://www.openarchives.org/OAI/openarchivesprotocol.html
 
-* Discuss if the Publishing Roles Ontology (PRO) [4] should play a role for the accessibility definition.
+Therefore, a semantic mapping should be created and assessed with the communities to determine how the mapping can be configured and adapted. The available B2FIND API can be used to leverage the configuration of the mappings and new metadata ingestion. The publication of the new metadata follows the process: “After the iterated process of adaption and review of the mapping has achieved an agreed state, an initial upload of the mapped records is performed”. 
 
-* Apply a caching approach on the proxy side to speed up the solution
+3. Validate "A" (FAIR), accessibility of sensitive data (e.g. health)
+(a) Insert diverse types of data from distinct domains (e.g. e-health, logistics, emergency);
+(b) Execute metrics evaluation;
+(c) Analyze results and describe open issues that should be addressed.
+
+4. Discuss an approach to include FDP level 5
+
+5. Discuss if the Publishing Roles Ontology (PRO) [4] should play a role for the accessibility definition.
+
+6. Apply a caching approach on the proxy side to speed up the solution
 
 ## Main EUDAT resources
 * B2SHARE API: https://B2SHARE.eudat.eu/help/api
