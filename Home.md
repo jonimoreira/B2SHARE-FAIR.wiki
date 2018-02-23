@@ -663,7 +663,13 @@ The POC showed the efficacy of the approach, demonstrating how to enable B2SHARE
 **R3. Identify mappings between B2SHARE and FDP**
 > > The solution was inspired in the approaches of MDE transformation and semantic translation, which enable mappings between data representations. Therefore, prior knowledge in these researches supported the identification of mappings between B2SHARE REST API and FDP.  
 
-The POC validation showed that the automatic translations could produce the desired results in terms of compliance with FDP specification. Results show that all metadata used by B2SHARE-FAIR follow the metadata of the FDP layers, metadata from other existing ontologies (e.g. PRO) and the B2SHARE ontology. Furthermore, the performance analysis illustrated a worst scenario where the test scripts and B2SHARE-FAIR REST run in parallel (concurring resources) in a basic and powerless VM. Even so, the results showed that this solution can provide an adequate performance, where the smaller overhead was measured as 6.13% and the higher overhead was measured as 42.35%. We believe that the overhead caused by the proxy is due to (1) network latency between the servers; and (2) the low capacity of the application server where B2SHARE-FAIR was deployed. Therefore, we believe that this performance can be improved by deployment configurations. 
+The POC validation showed that the automatic translations could produce the desired results in terms of compliance with FDP specification. Results show that all metadata used by B2SHARE-FAIR follow the metadata of the FDP layers, metadata from other existing ontologies (e.g. PRO) and the B2SHARE ontology. 
+
+Furthermore, the performance analysis illustrated a worst scenario where the test scripts and B2SHARE-FAIR REST run in parallel (concurring resources) in a basic and powerless VM. Even so, the results showed that this solution can provide an adequate performance, where the smaller overhead was measured as 6.13% and the higher overhead was measured as 42.35%. We believe that the overhead caused by the proxy is due to:
+1. network latency between the servers; 
+2. the low capacity of the application server where B2SHARE-FAIR was deployed. 
+
+Therefore, we believe that this performance can be improved by deployment configurations. 
 
 Among the open issues identified as outcome of this POC, we highlight:
 1. It is required to adopt a well-established process to manage the translations for the root and community schemas, i.e. for each metadata of the record level (FDP dataset). We believe that a procedure should be implanted, for example:  
@@ -714,23 +720,22 @@ The procedure to publish metadata in B2FIND is in https://eudat.eu/services/user
 “B2FIND is open to discuss metadata publishing with interested communities and accompanies participants through the integration process”. 
 The semantic mapping of the harvested metadata uses an elaborate and flexible software stack, which allows clearly formulated and easy implementation of the mapping rules according to your specific needs. 
 Two prerequisites must be fulfilled to publish metadata in the B2FIND catalogue:
--	A service for providing and transferring the metadata.
--	The definition of a community specific mapping.
-Providing metadata to B2FIND: OAI-PMH protocol 
+- A service for providing and transferring the metadata.
+- The definition of a community specific mapping.
+- Provide metadata to B2FIND: OAI-PMH protocol 
 http://www.openarchives.org/OAI/openarchivesprotocol.html
 
 Therefore, a semantic mapping should be created and assessed with the communities to determine how the mapping can be configured and adapted. The available B2FIND API can be used to leverage the configuration of the mappings and new metadata ingestion. The publication of the new metadata follows the process: “After the iterated process of adaption and review of the mapping has achieved an agreed state, an initial upload of the mapped records is performed”. 
 
-3. Validate "A" (FAIR), accessibility of sensitive data (e.g. health)
+3. Validate "A" (FAIR), accessibility of sensitive data (e.g. health). Discuss if the Publishing Roles Ontology (https://sparontologies.github.io/pro/current/pro.html) should play a role for the accessibility definition.
+
 * a. Insert diverse types of data from distinct domains (e.g. e-health, logistics, emergency);
 * b. Execute metrics evaluation;
 * c. Analyze results and describe open issues that should be addressed.
 
 4. Discuss an approach to include FDP level 5
 
-5. Discuss if the Publishing Roles Ontology (PRO) [4] should play a role for the accessibility definition.
-
-6. Apply a caching approach on the proxy side to speed up the solution
+5. Apply cache solution on the proxy side to speed-up the solution
 
 ## Main EUDAT resources
 * B2SHARE API: https://B2SHARE.eudat.eu/help/api
