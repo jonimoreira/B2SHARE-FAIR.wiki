@@ -601,8 +601,6 @@ Performance analysis of the total transaction time to access a resource, compari
 6. Two test cases: two query strings pre-selected
 7. Ten test cases: ten files (buckets) pre-selected, varying the number of contents (versions)
 
-**Obs.:** an algorithm of anomalies detection was implemented to remove noisy measurements:
-
 
 - Test data (input):
 1. NA
@@ -627,6 +625,14 @@ Performance analysis of the total transaction time to access a resource, compari
 5. Average: (A) XXms ==> (B) YYms, difference = 
 6. Average: (A) XXms ==> (B) YYms, difference = 
 7. Average: (A) XXms ==> (B) YYms, difference = 
+
+**Obs.:** an algorithm of anomalies detection was implemented to remove noisy measurements:
+
+The test rounds had the variables: 
+*numCalls = number of synchronous calls
+*numCallsBlocks = each numCalls calls were executed by this number of blocks
+*difference = % of the overhead comparing B2SHARE-FAIR with B2SHARE 
+*anomalies = number of anomalies found within numCallsBlocks blocks  
 
 **Obs.:** a threat to this validation observed in this scenario, which probably affected the results (for worst), is that both B2SHARE-FAIR REST API and the tests scripts were executed together in the same environment (VM described above).
 
