@@ -153,15 +153,587 @@ https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/src/fair/tests/data/fdp_
 http://localhost:8000/catalogs/
 
 ```json
-[{"@id": "https://trng-b2share.eudat.eu/api/communities/c4234f93-da96-4d2f-a2c8-fa83d0775212", "foaf:logo": "/img/communities/aalto.jpg", "dct:description": "Aalto University", "@context": {"b2": "https://b2share.eudat.eu/ontology/b2share/", "foaf": "http://xmlns.com/foaf/", "dcat": "http://www.w3.org/ns/dcat#", "rdfs": "http://www.w3.org/2000/01/rdf-schema#", "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#", "lang": "http://id.loc.gov/vocabulary/iso639-1/", "fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#", "owl": "http://www.w3.org/2002/07/owl#", "dct": "http://purl.org/dc/terms/", "xsd": "http://www.w3.org/2001/XMLSchema#", "pro": "http://purl.org/spar/pro/"}, "b2:publication_workflow": "direct_publish", "dct:identifier": "c4234f93-da96-4d2f-a2c8-fa83d0775212", "dct:modified": "Wed, 21 Dec 2016 08:57:40 GMT", "@type": "dcat:Catalog", "b2:MemberRole": {"dct:description": "Member role of the community \"Aalto\"", "@id": "com:c4234f93da964d2fa2c8fa83d0775212:member", "@type": "pro:PublishingRole", "dct:identifier": 2, "dct:title": "com:c4234f93da964d2fa2c8fa83d0775212:member"}, "dct:title": "Aalto", "b2:restricted_submission": true, "b2:AdminRole": {"dct:description": "Admin role of the community \"Aalto\"", "@id": "com:c4234f93da964d2fa2c8fa83d0775212:admin", "@type": "pro:PublishingRole", "dct:identifier": 1, "dct:title": "com:c4234f93da964d2fa2c8fa83d0775212:admin"}, "dct:issued": "Wed, 21 Dec 2016 08:57:40 GMT"}, {"@id": "https://trng-b2share.eudat.eu/api/communities/99916f6f-9a2c-4feb-a342-6552ac7f1529", "foaf:logo": "/img/communities/bbmri.png", "dct:description": "Biomedical Research.", "@context": {"b2": "https://b2share.eudat.eu/ontology/b2share/", "foaf": "http://xmlns.com/foaf/", "dcat": "http://www.w3.org/ns/dcat#", "rdfs": "http://www.w3.org/2000/01/rdf-schema#", "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#", "lang": "http://id.loc.gov/vocabulary/iso639-1/", "fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#", "owl": "http://www.w3.org/2002/07/owl#", "dct": "http://purl.org/dc/terms/", "xsd": "http://www.w3.org/2001/XMLSchema#", "pro": "http://purl.org/spar/pro/"}, "b2:publication_workflow": "direct_publish", "dct:identifier": "99916f6f-9a2c-4feb-a342-6552ac7f1529", "dct:modified": "Wed, 21 Dec 2016 08:57:40 GMT", "@type": "dcat:Catalog", "b2:MemberRole": {"dct:description": "Member role of the community \"BBMRI\"", "@id": "com:99916f6f9a2c4feba3426552ac7f1529:member", "@type": "pro:PublishingRole", "dct:identifier": 4, "dct:title": "com:99916f6f9a2c4feba3426552ac7f1529:member"}, "dct:title": "BBMRI", "b2:restricted_submission": false, "b2:AdminRole": {"dct:description": "Admin role of the community \"BBMRI\"", "@id": "com:99916f6f9a2c4feba3426552ac7f1529:admin", "@type": "pro:PublishingRole", "dct:identifier": 3, "dct:title": "com:99916f6f9a2c4feba3426552ac7f1529:admin"}, "dct:issued": "Wed, 21 Dec 2016 08:57:40 GMT"}, {"@id": "https://trng-b2share.eudat.eu/api/communities/0afede87-2bf2-4d89-867e-d2ee57251c62", "foaf:logo": "/img/communities/clarin.png", "dct:description": "Linguistic data", "@context": {"b2": "https://b2share.eudat.eu/ontology/b2share/", "foaf": "http://xmlns.com/foaf/", "dcat": "http://www.w3.org/ns/dcat#", "rdfs": "http://www.w3.org/2000/01/rdf-schema#", "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#", "lang": "http://id.loc.gov/vocabulary/iso639-1/", "fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#", "owl": "http://www.w3.org/2002/07/owl#", "dct": "http://purl.org/dc/terms/", "xsd": "http://www.w3.org/2001/XMLSchema#", "pro": "http://purl.org/spar/pro/"}, "b2:publication_workflow": "direct_publish", "dct:identifier": "0afede87-2bf2-4d89-867e-d2ee57251c62", "dct:modified": "Wed, 21 Dec 2016 08:57:40 GMT", "@type": "dcat:Catalog", "b2:MemberRole": {"dct:description": "Member role of the community \"CLARIN\"", "@id": "com:0afede872bf24d89867ed2ee57251c62:member", "@type": "pro:PublishingRole", "dct:identifier": 6, "dct:title": "com:0afede872bf24d89867ed2ee57251c62:member"}, "dct:title": "CLARIN", "b2:restricted_submission": false, "b2:AdminRole": {"dct:description": "Admin role of the community \"CLARIN\"", "@id": "com:0afede872bf24d89867ed2ee57251c62:admin", "@type": "pro:PublishingRole", "dct:identifier": 5, "dct:title": "com:0afede872bf24d89867ed2ee57251c62:admin"}, "dct:issued": "Wed, 21 Dec 2016 08:57:40 GMT"}, {"@id": "https://trng-b2share.eudat.eu/api/communities/94a9567e-2fba-4677-8fde-a8b68bdb63e8", "foaf:logo": "/img/communities/drihm.png", "dct:description": "Meteorology and climate data.", "@context": {"b2": "https://b2share.eudat.eu/ontology/b2share/", "foaf": "http://xmlns.com/foaf/", "dcat": "http://www.w3.org/ns/dcat#", "rdfs": "http://www.w3.org/2000/01/rdf-schema#", "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#", "lang": "http://id.loc.gov/vocabulary/iso639-1/", "fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#", "owl": "http://www.w3.org/2002/07/owl#", "dct": "http://purl.org/dc/terms/", "xsd": "http://www.w3.org/2001/XMLSchema#", "pro": "http://purl.org/spar/pro/"}, "b2:publication_workflow": "direct_publish", "dct:identifier": "94a9567e-2fba-4677-8fde-a8b68bdb63e8", "dct:modified": "Wed, 21 Dec 2016 08:57:40 GMT", "@type": "dcat:Catalog", "b2:MemberRole": {"dct:description": "Member role of the community \"DRIHM\"", "@id": "com:94a9567e2fba46778fdea8b68bdb63e8:member", "@type": "pro:PublishingRole", "dct:identifier": 8, "dct:title": "com:94a9567e2fba46778fdea8b68bdb63e8:member"}, "dct:title": "DRIHM", "b2:restricted_submission": false, "b2:AdminRole": {"dct:description": "Admin role of the community \"DRIHM\"", "@id": "com:94a9567e2fba46778fdea8b68bdb63e8:admin", "@type": "pro:PublishingRole", "dct:identifier": 7, "dct:title": "com:94a9567e2fba46778fdea8b68bdb63e8:admin"}, "dct:issued": "Wed, 21 Dec 2016 08:57:40 GMT"}, {"@id": "https://trng-b2share.eudat.eu/api/communities/b344f92a-cd0e-4e4c-aa09-28b5f95f7e41", "foaf:logo": "/img/communities/eiscat.png", "dct:description": "Incoherent scatter radar data", "@context": {"b2": "https://b2share.eudat.eu/ontology/b2share/", "foaf": "http://xmlns.com/foaf/", "dcat": "http://www.w3.org/ns/dcat#", "rdfs": "http://www.w3.org/2000/01/rdf-schema#", "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#", "lang": "http://id.loc.gov/vocabulary/iso639-1/", "fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#", "owl": "http://www.w3.org/2002/07/owl#", "dct": "http://purl.org/dc/terms/", "xsd": "http://www.w3.org/2001/XMLSchema#", "pro": "http://purl.org/spar/pro/"}, "b2:publication_workflow": "direct_publish", "dct:identifier": "b344f92a-cd0e-4e4c-aa09-28b5f95f7e41", "dct:modified": "Wed, 21 Dec 2016 08:57:40 GMT", "@type": "dcat:Catalog", "b2:MemberRole": {"dct:description": "Member role of the community \"EISCAT\"", "@id": "com:b344f92acd0e4e4caa0928b5f95f7e41:member", "@type": "pro:PublishingRole", "dct:identifier": 10, "dct:title": "com:b344f92acd0e4e4caa0928b5f95f7e41:member"}, "dct:title": "EISCAT", "b2:restricted_submission": true, "b2:AdminRole": {"dct:description": "Admin role of the community \"EISCAT\"", "@id": "com:b344f92acd0e4e4caa0928b5f95f7e41:admin", "@type": "pro:PublishingRole", "dct:identifier": 9, "dct:title": "com:b344f92acd0e4e4caa0928b5f95f7e41:admin"}, "dct:issued": "Wed, 21 Dec 2016 08:57:40 GMT"}, {"@id": "https://trng-b2share.eudat.eu/api/communities/e9b9792e-79fb-4b07-b6b4-b9c2bd06d095", "foaf:logo": "/img/communities/eudat.png", "dct:description": "The big Eudat community. Use this community if no other is suited for you", "@context": {"b2": "https://b2share.eudat.eu/ontology/b2share/", "foaf": "http://xmlns.com/foaf/", "dcat": "http://www.w3.org/ns/dcat#", "rdfs": "http://www.w3.org/2000/01/rdf-schema#", "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#", "lang": "http://id.loc.gov/vocabulary/iso639-1/", "fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#", "owl": "http://www.w3.org/2002/07/owl#", "dct": "http://purl.org/dc/terms/", "xsd": "http://www.w3.org/2001/XMLSchema#", "pro": "http://purl.org/spar/pro/"}, "b2:publication_workflow": "direct_publish", "dct:identifier": "e9b9792e-79fb-4b07-b6b4-b9c2bd06d095", "dct:modified": "Wed, 21 Dec 2016 08:57:40 GMT", "@type": "dcat:Catalog", "b2:MemberRole": {"dct:description": "Member role of the community \"EUDAT\"", "@id": "com:e9b9792e79fb4b07b6b4b9c2bd06d095:member", "@type": "pro:PublishingRole", "dct:identifier": 12, "dct:title": "com:e9b9792e79fb4b07b6b4b9c2bd06d095:member"}, "dct:title": "EUDAT", "b2:restricted_submission": false, "b2:AdminRole": {"dct:description": "Admin role of the community \"EUDAT\"", "@id": "com:e9b9792e79fb4b07b6b4b9c2bd06d095:admin", "@type": "pro:PublishingRole", "dct:identifier": 11, "dct:title": "com:e9b9792e79fb4b07b6b4b9c2bd06d095:admin"}, "dct:issued": "Wed, 21 Dec 2016 08:57:40 GMT"}, {"@id": "https://trng-b2share.eudat.eu/api/communities/893fad89-dc4a-4f1b-a9ba-4240aa18e12b", "foaf:logo": "/img/communities/euon.png", "dct:description": "Ontological data.", "@context": {"b2": "https://b2share.eudat.eu/ontology/b2share/", "foaf": "http://xmlns.com/foaf/", "dcat": "http://www.w3.org/ns/dcat#", "rdfs": "http://www.w3.org/2000/01/rdf-schema#", "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#", "lang": "http://id.loc.gov/vocabulary/iso639-1/", "fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#", "owl": "http://www.w3.org/2002/07/owl#", "dct": "http://purl.org/dc/terms/", "xsd": "http://www.w3.org/2001/XMLSchema#", "pro": "http://purl.org/spar/pro/"}, "b2:publication_workflow": "direct_publish", "dct:identifier": "893fad89-dc4a-4f1b-a9ba-4240aa18e12b", "dct:modified": "Wed, 21 Dec 2016 08:57:40 GMT", "@type": "dcat:Catalog", "b2:MemberRole": {"dct:description": "Member role of the community \"EUON\"", "@id": "com:893fad89dc4a4f1ba9ba4240aa18e12b:member", "@type": "pro:PublishingRole", "dct:identifier": 14, "dct:title": "com:893fad89dc4a4f1ba9ba4240aa18e12b:member"}, "dct:title": "EUON", "b2:restricted_submission": false, "b2:AdminRole": {"dct:description": "Admin role of the community \"EUON\"", "@id": "com:893fad89dc4a4f1ba9ba4240aa18e12b:admin", "@type": "pro:PublishingRole", "dct:identifier": 13, "dct:title": "com:893fad89dc4a4f1ba9ba4240aa18e12b:admin"}, "dct:issued": "Wed, 21 Dec 2016 08:57:40 GMT"}, {"@id": "https://trng-b2share.eudat.eu/api/communities/867c4e67-9227-4b6f-8595-c97d37e9de61", "foaf:logo": "/img/communities/gbif.png", "dct:description": "Biodiversity data.", "@context": {"b2": "https://b2share.eudat.eu/ontology/b2share/", "foaf": "http://xmlns.com/foaf/", "dcat": "http://www.w3.org/ns/dcat#", "rdfs": "http://www.w3.org/2000/01/rdf-schema#", "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#", "lang": "http://id.loc.gov/vocabulary/iso639-1/", "fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#", "owl": "http://www.w3.org/2002/07/owl#", "dct": "http://purl.org/dc/terms/", "xsd": "http://www.w3.org/2001/XMLSchema#", "pro": "http://purl.org/spar/pro/"}, "b2:publication_workflow": "direct_publish", "dct:identifier": "867c4e67-9227-4b6f-8595-c97d37e9de61", "dct:modified": "Wed, 21 Dec 2016 08:57:40 GMT", "@type": "dcat:Catalog", "b2:MemberRole": {"dct:description": "Member role of the community \"GBIF\"", "@id": "com:867c4e6792274b6f8595c97d37e9de61:member", "@type": "pro:PublishingRole", "dct:identifier": 16, "dct:title": "com:867c4e6792274b6f8595c97d37e9de61:member"}, "dct:title": "GBIF", "b2:restricted_submission": false, "b2:AdminRole": {"dct:description": "Admin role of the community \"GBIF\"", "@id": "com:867c4e6792274b6f8595c97d37e9de61:admin", "@type": "pro:PublishingRole", "dct:identifier": 15, "dct:title": "com:867c4e6792274b6f8595c97d37e9de61:admin"}, "dct:issued": "Wed, 21 Dec 2016 08:57:40 GMT"}, {"@id": "https://trng-b2share.eudat.eu/api/communities/d952913c-451e-4b5c-817e-d578dc8a4469", "foaf:logo": "/img/communities/lter.jpg", "dct:description": "Long-Term Ecosystem Research in Europe", "@context": {"b2": "https://b2share.eudat.eu/ontology/b2share/", "foaf": "http://xmlns.com/foaf/", "dcat": "http://www.w3.org/ns/dcat#", "rdfs": "http://www.w3.org/2000/01/rdf-schema#", "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#", "lang": "http://id.loc.gov/vocabulary/iso639-1/", "fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#", "owl": "http://www.w3.org/2002/07/owl#", "dct": "http://purl.org/dc/terms/", "xsd": "http://www.w3.org/2001/XMLSchema#", "pro": "http://purl.org/spar/pro/"}, "b2:publication_workflow": "direct_publish", "dct:identifier": "d952913c-451e-4b5c-817e-d578dc8a4469", "dct:modified": "Wed, 21 Dec 2016 08:57:40 GMT", "@type": "dcat:Catalog", "b2:MemberRole": {"dct:description": "Member role of the community \"LTER\"", "@id": "com:d952913c451e4b5c817ed578dc8a4469:member", "@type": "pro:PublishingRole", "dct:identifier": 18, "dct:title": "com:d952913c451e4b5c817ed578dc8a4469:member"}, "dct:title": "LTER", "b2:restricted_submission": false, "b2:AdminRole": {"dct:description": "Admin role of the community \"LTER\"", "@id": "com:d952913c451e4b5c817ed578dc8a4469:admin", "@type": "pro:PublishingRole", "dct:identifier": 17, "dct:title": "com:d952913c451e4b5c817ed578dc8a4469:admin"}, "dct:issued": "Wed, 21 Dec 2016 08:57:40 GMT"}, {"@id": "https://trng-b2share.eudat.eu/api/communities/4ba7c0fd-1435-4313-9c13-4d888d60321a", "foaf:logo": "/img/communities/nrm.png", "dct:description": "Herbarium data.", "@context": {"b2": "https://b2share.eudat.eu/ontology/b2share/", "foaf": "http://xmlns.com/foaf/", "dcat": "http://www.w3.org/ns/dcat#", "rdfs": "http://www.w3.org/2000/01/rdf-schema#", "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#", "lang": "http://id.loc.gov/vocabulary/iso639-1/", "fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#", "owl": "http://www.w3.org/2002/07/owl#", "dct": "http://purl.org/dc/terms/", "xsd": "http://www.w3.org/2001/XMLSchema#", "pro": "http://purl.org/spar/pro/"}, "b2:publication_workflow": "direct_publish", "dct:identifier": "4ba7c0fd-1435-4313-9c13-4d888d60321a", "dct:modified": "Wed, 21 Dec 2016 08:57:40 GMT", "@type": "dcat:Catalog", "b2:MemberRole": {"dct:description": "Member role of the community \"NRM\"", "@id": "com:4ba7c0fd143543139c134d888d60321a:member", "@type": "pro:PublishingRole", "dct:identifier": 20, "dct:title": "com:4ba7c0fd143543139c134d888d60321a:member"}, "dct:title": "NRM", "b2:restricted_submission": false, "b2:AdminRole": {"dct:description": "Admin role of the community \"NRM\"", "@id": "com:4ba7c0fd143543139c134d888d60321a:admin", "@type": "pro:PublishingRole", "dct:identifier": 19, "dct:title": "com:4ba7c0fd143543139c134d888d60321a:admin"}, "dct:issued": "Wed, 21 Dec 2016 08:57:40 GMT"}, {"@id": "https://trng-b2share.eudat.eu/api/communities/8d963a29-5e19-492b-8cfe-97da4f54fad2", "foaf:logo": "/img/communities/rda.png", "dct:description": "Research Data Alliance", "@context": {"b2": "https://b2share.eudat.eu/ontology/b2share/", "foaf": "http://xmlns.com/foaf/", "dcat": "http://www.w3.org/ns/dcat#", "rdfs": "http://www.w3.org/2000/01/rdf-schema#", "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#", "lang": "http://id.loc.gov/vocabulary/iso639-1/", "fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#", "owl": "http://www.w3.org/2002/07/owl#", "dct": "http://purl.org/dc/terms/", "xsd": "http://www.w3.org/2001/XMLSchema#", "pro": "http://purl.org/spar/pro/"}, "b2:publication_workflow": "direct_publish", "dct:identifier": "8d963a29-5e19-492b-8cfe-97da4f54fad2", "dct:modified": "Wed, 21 Dec 2016 08:57:40 GMT", "@type": "dcat:Catalog", "b2:MemberRole": {"dct:description": "Member role of the community \"RDA\"", "@id": "com:8d963a295e19492b8cfe97da4f54fad2:member", "@type": "pro:PublishingRole", "dct:identifier": 22, "dct:title": "com:8d963a295e19492b8cfe97da4f54fad2:member"}, "dct:title": "RDA", "b2:restricted_submission": true, "b2:AdminRole": {"dct:description": "Admin role of the community \"RDA\"", "@id": "com:8d963a295e19492b8cfe97da4f54fad2:admin", "@type": "pro:PublishingRole", "dct:identifier": 21, "dct:title": "com:8d963a295e19492b8cfe97da4f54fad2:admin"}, "dct:issued": "Wed, 21 Dec 2016 08:57:40 GMT"}, {"@id": "https://trng-b2share.eudat.eu/api/communities/0c97d6d2-88da-473a-8d30-2f4e730ed4a2", "foaf:logo": "/img/communities/epos.png", "dct:description": "European Plate Observing System", "@context": {"b2": "https://b2share.eudat.eu/ontology/b2share/", "foaf": "http://xmlns.com/foaf/", "dcat": "http://www.w3.org/ns/dcat#", "rdfs": "http://www.w3.org/2000/01/rdf-schema#", "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#", "lang": "http://id.loc.gov/vocabulary/iso639-1/", "fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#", "owl": "http://www.w3.org/2002/07/owl#", "dct": "http://purl.org/dc/terms/", "xsd": "http://www.w3.org/2001/XMLSchema#", "pro": "http://purl.org/spar/pro/"}, "b2:publication_workflow": "direct_publish", "dct:identifier": "0c97d6d2-88da-473a-8d30-2f4e730ed4a2", "dct:modified": "Tue, 09 May 2017 13:45:39 GMT", "@type": "dcat:Catalog", "b2:MemberRole": {"dct:description": "Member role of the community \"EPOS\"", "@id": "com:0c97d6d288da473a8d302f4e730ed4a2:member", "@type": "pro:PublishingRole", "dct:identifier": 24, "dct:title": "com:0c97d6d288da473a8d302f4e730ed4a2:member"}, "dct:title": "EPOS", "b2:restricted_submission": false, "b2:AdminRole": {"dct:description": "Admin role of the community \"EPOS\"", "@id": "com:0c97d6d288da473a8d302f4e730ed4a2:admin", "@type": "pro:PublishingRole", "dct:identifier": 23, "dct:title": "com:0c97d6d288da473a8d302f4e730ed4a2:admin"}, "dct:issued": "Tue, 09 May 2017 13:45:39 GMT"}, {"@id": "https://trng-b2share.eudat.eu/api/communities/3b04f6f0-f52c-42c6-ba02-db7a8d68aea6", "foaf:logo": "/img/communities/workflow.png", "dct:description": "Test community for publication_workflow", "@context": {"b2": "https://b2share.eudat.eu/ontology/b2share/", "foaf": "http://xmlns.com/foaf/", "dcat": "http://www.w3.org/ns/dcat#", "rdfs": "http://www.w3.org/2000/01/rdf-schema#", "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#", "lang": "http://id.loc.gov/vocabulary/iso639-1/", "fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#", "owl": "http://www.w3.org/2002/07/owl#", "dct": "http://purl.org/dc/terms/", "xsd": "http://www.w3.org/2001/XMLSchema#", "pro": "http://purl.org/spar/pro/"}, "b2:publication_workflow": "direct_publish", "dct:identifier": "3b04f6f0-f52c-42c6-ba02-db7a8d68aea6", "dct:modified": "Tue, 31 Oct 2017 10:45:06 GMT", "@type": "dcat:Catalog", "b2:MemberRole": {"dct:description": "Member role of the community \"workflow\"", "@id": "com:3b04f6f0f52c42c6ba02db7a8d68aea6:member", "@type": "pro:PublishingRole", "dct:identifier": 26, "dct:title": "com:3b04f6f0f52c42c6ba02db7a8d68aea6:member"}, "dct:title": "workflow", "b2:restricted_submission": false, "b2:AdminRole": {"dct:description": "Admin role of the community \"workflow\"", "@id": "com:3b04f6f0f52c42c6ba02db7a8d68aea6:admin", "@type": "pro:PublishingRole", "dct:identifier": 25, "dct:title": "com:3b04f6f0f52c42c6ba02db7a8d68aea6:admin"}, "dct:issued": "Tue, 31 Oct 2017 10:45:06 GMT"}, {"@id": "https://trng-b2share.eudat.eu/api/communities/2854dbc2-59d7-4d6b-bdbd-a7bee231c7f0", "foaf:logo": "/img/communities/liferespira.png", "dct:description": "Urban air quality data", "@context": {"b2": "https://b2share.eudat.eu/ontology/b2share/", "foaf": "http://xmlns.com/foaf/", "dcat": "http://www.w3.org/ns/dcat#", "rdfs": "http://www.w3.org/2000/01/rdf-schema#", "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#", "lang": "http://id.loc.gov/vocabulary/iso639-1/", "fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#", "owl": "http://www.w3.org/2002/07/owl#", "dct": "http://purl.org/dc/terms/", "xsd": "http://www.w3.org/2001/XMLSchema#", "pro": "http://purl.org/spar/pro/"}, "b2:publication_workflow": "direct_publish", "dct:identifier": "2854dbc2-59d7-4d6b-bdbd-a7bee231c7f0", "dct:modified": "Wed, 10 Jan 2018 14:02:31 GMT", "@type": "dcat:Catalog", "b2:MemberRole": {"dct:description": "Member role of the community \"LIFE+RESPIRA\"", "@id": "com:2854dbc259d74d6bbdbda7bee231c7f0:member", "@type": "pro:PublishingRole", "dct:identifier": 28, "dct:title": "com:2854dbc259d74d6bbdbda7bee231c7f0:member"}, "dct:title": "LIFE+RESPIRA", "b2:restricted_submission": false, "b2:AdminRole": {"dct:description": "Admin role of the community \"LIFE+RESPIRA\"", "@id": "com:2854dbc259d74d6bbdbda7bee231c7f0:admin", "@type": "pro:PublishingRole", "dct:identifier": 27, "dct:title": "com:2854dbc259d74d6bbdbda7bee231c7f0:admin"}, "dct:issued": "Wed, 10 Jan 2018 14:02:31 GMT"}]
+[
+	{
+		"@id": "https://trng-b2share.eudat.eu/api/communities/c4234f93-da96-4d2f-a2c8-fa83d0775212",
+		"foaf:logo": "/img/communities/aalto.jpg",
+		"dct:description": "Aalto University",
+		"@context": {
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"foaf": "http://xmlns.com/foaf/",
+			"dcat": "http://www.w3.org/ns/dcat#",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dct": "http://purl.org/dc/terms/",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"pro": "http://purl.org/spar/pro/"
+		},
+		"b2:publication_workflow": "direct_publish",
+		"dct:identifier": "c4234f93-da96-4d2f-a2c8-fa83d0775212",
+		"dct:modified": "Wed, 21 Dec 2016 08:57:40 GMT",
+		"@type": "dcat:Catalog",
+		"b2:MemberRole": {
+			"dct:description": "Member role of the community \"Aalto\"",
+			"@id": "com:c4234f93da964d2fa2c8fa83d0775212:member",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 2,
+			"dct:title": "com:c4234f93da964d2fa2c8fa83d0775212:member"
+		},
+		"dct:title": "Aalto",
+		"b2:restricted_submission": true,
+		"b2:AdminRole": {
+			"dct:description": "Admin role of the community \"Aalto\"",
+			"@id": "com:c4234f93da964d2fa2c8fa83d0775212:admin",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 1,
+			"dct:title": "com:c4234f93da964d2fa2c8fa83d0775212:admin"
+		},
+		"dct:issued": "Wed, 21 Dec 2016 08:57:40 GMT"
+	},
+	{
+		"@id": "https://trng-b2share.eudat.eu/api/communities/99916f6f-9a2c-4feb-a342-6552ac7f1529",
+		"foaf:logo": "/img/communities/bbmri.png",
+		"dct:description": "Biomedical Research.",
+		"@context": {
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"foaf": "http://xmlns.com/foaf/",
+			"dcat": "http://www.w3.org/ns/dcat#",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dct": "http://purl.org/dc/terms/",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"pro": "http://purl.org/spar/pro/"
+		},
+		"b2:publication_workflow": "direct_publish",
+		"dct:identifier": "99916f6f-9a2c-4feb-a342-6552ac7f1529",
+		"dct:modified": "Wed, 21 Dec 2016 08:57:40 GMT",
+		"@type": "dcat:Catalog",
+		"b2:MemberRole": {
+			"dct:description": "Member role of the community \"BBMRI\"",
+			"@id": "com:99916f6f9a2c4feba3426552ac7f1529:member",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 4,
+			"dct:title": "com:99916f6f9a2c4feba3426552ac7f1529:member"
+		},
+		"dct:title": "BBMRI",
+		"b2:restricted_submission": false,
+		"b2:AdminRole": {
+			"dct:description": "Admin role of the community \"BBMRI\"",
+			"@id": "com:99916f6f9a2c4feba3426552ac7f1529:admin",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 3,
+			"dct:title": "com:99916f6f9a2c4feba3426552ac7f1529:admin"
+		},
+		"dct:issued": "Wed, 21 Dec 2016 08:57:40 GMT"
+	},
+	{
+		"@id": "https://trng-b2share.eudat.eu/api/communities/0afede87-2bf2-4d89-867e-d2ee57251c62",
+		"foaf:logo": "/img/communities/clarin.png",
+		"dct:description": "Linguistic data",
+		"@context": {
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"foaf": "http://xmlns.com/foaf/",
+			"dcat": "http://www.w3.org/ns/dcat#",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dct": "http://purl.org/dc/terms/",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"pro": "http://purl.org/spar/pro/"
+		},
+		"b2:publication_workflow": "direct_publish",
+		"dct:identifier": "0afede87-2bf2-4d89-867e-d2ee57251c62",
+		"dct:modified": "Wed, 21 Dec 2016 08:57:40 GMT",
+		"@type": "dcat:Catalog",
+		"b2:MemberRole": {
+			"dct:description": "Member role of the community \"CLARIN\"",
+			"@id": "com:0afede872bf24d89867ed2ee57251c62:member",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 6,
+			"dct:title": "com:0afede872bf24d89867ed2ee57251c62:member"
+		},
+		"dct:title": "CLARIN",
+		"b2:restricted_submission": false,
+		"b2:AdminRole": {
+			"dct:description": "Admin role of the community \"CLARIN\"",
+			"@id": "com:0afede872bf24d89867ed2ee57251c62:admin",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 5,
+			"dct:title": "com:0afede872bf24d89867ed2ee57251c62:admin"
+		},
+		"dct:issued": "Wed, 21 Dec 2016 08:57:40 GMT"
+	},
+	{
+		"@id": "https://trng-b2share.eudat.eu/api/communities/94a9567e-2fba-4677-8fde-a8b68bdb63e8",
+		"foaf:logo": "/img/communities/drihm.png",
+		"dct:description": "Meteorology and climate data.",
+		"@context": {
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"foaf": "http://xmlns.com/foaf/",
+			"dcat": "http://www.w3.org/ns/dcat#",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dct": "http://purl.org/dc/terms/",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"pro": "http://purl.org/spar/pro/"
+		},
+		"b2:publication_workflow": "direct_publish",
+		"dct:identifier": "94a9567e-2fba-4677-8fde-a8b68bdb63e8",
+		"dct:modified": "Wed, 21 Dec 2016 08:57:40 GMT",
+		"@type": "dcat:Catalog",
+		"b2:MemberRole": {
+			"dct:description": "Member role of the community \"DRIHM\"",
+			"@id": "com:94a9567e2fba46778fdea8b68bdb63e8:member",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 8,
+			"dct:title": "com:94a9567e2fba46778fdea8b68bdb63e8:member"
+		},
+		"dct:title": "DRIHM",
+		"b2:restricted_submission": false,
+		"b2:AdminRole": {
+			"dct:description": "Admin role of the community \"DRIHM\"",
+			"@id": "com:94a9567e2fba46778fdea8b68bdb63e8:admin",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 7,
+			"dct:title": "com:94a9567e2fba46778fdea8b68bdb63e8:admin"
+		},
+		"dct:issued": "Wed, 21 Dec 2016 08:57:40 GMT"
+	},
+	{
+		"@id": "https://trng-b2share.eudat.eu/api/communities/b344f92a-cd0e-4e4c-aa09-28b5f95f7e41",
+		"foaf:logo": "/img/communities/eiscat.png",
+		"dct:description": "Incoherent scatter radar data",
+		"@context": {
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"foaf": "http://xmlns.com/foaf/",
+			"dcat": "http://www.w3.org/ns/dcat#",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dct": "http://purl.org/dc/terms/",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"pro": "http://purl.org/spar/pro/"
+		},
+		"b2:publication_workflow": "direct_publish",
+		"dct:identifier": "b344f92a-cd0e-4e4c-aa09-28b5f95f7e41",
+		"dct:modified": "Wed, 21 Dec 2016 08:57:40 GMT",
+		"@type": "dcat:Catalog",
+		"b2:MemberRole": {
+			"dct:description": "Member role of the community \"EISCAT\"",
+			"@id": "com:b344f92acd0e4e4caa0928b5f95f7e41:member",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 10,
+			"dct:title": "com:b344f92acd0e4e4caa0928b5f95f7e41:member"
+		},
+		"dct:title": "EISCAT",
+		"b2:restricted_submission": true,
+		"b2:AdminRole": {
+			"dct:description": "Admin role of the community \"EISCAT\"",
+			"@id": "com:b344f92acd0e4e4caa0928b5f95f7e41:admin",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 9,
+			"dct:title": "com:b344f92acd0e4e4caa0928b5f95f7e41:admin"
+		},
+		"dct:issued": "Wed, 21 Dec 2016 08:57:40 GMT"
+	},
+	{
+		"@id": "https://trng-b2share.eudat.eu/api/communities/e9b9792e-79fb-4b07-b6b4-b9c2bd06d095",
+		"foaf:logo": "/img/communities/eudat.png",
+		"dct:description": "The big Eudat community. Use this community if no other is suited for you",
+		"@context": {
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"foaf": "http://xmlns.com/foaf/",
+			"dcat": "http://www.w3.org/ns/dcat#",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dct": "http://purl.org/dc/terms/",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"pro": "http://purl.org/spar/pro/"
+		},
+		"b2:publication_workflow": "direct_publish",
+		"dct:identifier": "e9b9792e-79fb-4b07-b6b4-b9c2bd06d095",
+		"dct:modified": "Wed, 21 Dec 2016 08:57:40 GMT",
+		"@type": "dcat:Catalog",
+		"b2:MemberRole": {
+			"dct:description": "Member role of the community \"EUDAT\"",
+			"@id": "com:e9b9792e79fb4b07b6b4b9c2bd06d095:member",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 12,
+			"dct:title": "com:e9b9792e79fb4b07b6b4b9c2bd06d095:member"
+		},
+		"dct:title": "EUDAT",
+		"b2:restricted_submission": false,
+		"b2:AdminRole": {
+			"dct:description": "Admin role of the community \"EUDAT\"",
+			"@id": "com:e9b9792e79fb4b07b6b4b9c2bd06d095:admin",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 11,
+			"dct:title": "com:e9b9792e79fb4b07b6b4b9c2bd06d095:admin"
+		},
+		"dct:issued": "Wed, 21 Dec 2016 08:57:40 GMT"
+	},
+	{
+		"@id": "https://trng-b2share.eudat.eu/api/communities/893fad89-dc4a-4f1b-a9ba-4240aa18e12b",
+		"foaf:logo": "/img/communities/euon.png",
+		"dct:description": "Ontological data.",
+		"@context": {
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"foaf": "http://xmlns.com/foaf/",
+			"dcat": "http://www.w3.org/ns/dcat#",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dct": "http://purl.org/dc/terms/",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"pro": "http://purl.org/spar/pro/"
+		},
+		"b2:publication_workflow": "direct_publish",
+		"dct:identifier": "893fad89-dc4a-4f1b-a9ba-4240aa18e12b",
+		"dct:modified": "Wed, 21 Dec 2016 08:57:40 GMT",
+		"@type": "dcat:Catalog",
+		"b2:MemberRole": {
+			"dct:description": "Member role of the community \"EUON\"",
+			"@id": "com:893fad89dc4a4f1ba9ba4240aa18e12b:member",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 14,
+			"dct:title": "com:893fad89dc4a4f1ba9ba4240aa18e12b:member"
+		},
+		"dct:title": "EUON",
+		"b2:restricted_submission": false,
+		"b2:AdminRole": {
+			"dct:description": "Admin role of the community \"EUON\"",
+			"@id": "com:893fad89dc4a4f1ba9ba4240aa18e12b:admin",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 13,
+			"dct:title": "com:893fad89dc4a4f1ba9ba4240aa18e12b:admin"
+		},
+		"dct:issued": "Wed, 21 Dec 2016 08:57:40 GMT"
+	},
+	{
+		"@id": "https://trng-b2share.eudat.eu/api/communities/867c4e67-9227-4b6f-8595-c97d37e9de61",
+		"foaf:logo": "/img/communities/gbif.png",
+		"dct:description": "Biodiversity data.",
+		"@context": {
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"foaf": "http://xmlns.com/foaf/",
+			"dcat": "http://www.w3.org/ns/dcat#",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dct": "http://purl.org/dc/terms/",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"pro": "http://purl.org/spar/pro/"
+		},
+		"b2:publication_workflow": "direct_publish",
+		"dct:identifier": "867c4e67-9227-4b6f-8595-c97d37e9de61",
+		"dct:modified": "Wed, 21 Dec 2016 08:57:40 GMT",
+		"@type": "dcat:Catalog",
+		"b2:MemberRole": {
+			"dct:description": "Member role of the community \"GBIF\"",
+			"@id": "com:867c4e6792274b6f8595c97d37e9de61:member",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 16,
+			"dct:title": "com:867c4e6792274b6f8595c97d37e9de61:member"
+		},
+		"dct:title": "GBIF",
+		"b2:restricted_submission": false,
+		"b2:AdminRole": {
+			"dct:description": "Admin role of the community \"GBIF\"",
+			"@id": "com:867c4e6792274b6f8595c97d37e9de61:admin",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 15,
+			"dct:title": "com:867c4e6792274b6f8595c97d37e9de61:admin"
+		},
+		"dct:issued": "Wed, 21 Dec 2016 08:57:40 GMT"
+	},
+	{
+		"@id": "https://trng-b2share.eudat.eu/api/communities/d952913c-451e-4b5c-817e-d578dc8a4469",
+		"foaf:logo": "/img/communities/lter.jpg",
+		"dct:description": "Long-Term Ecosystem Research in Europe",
+		"@context": {
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"foaf": "http://xmlns.com/foaf/",
+			"dcat": "http://www.w3.org/ns/dcat#",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dct": "http://purl.org/dc/terms/",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"pro": "http://purl.org/spar/pro/"
+		},
+		"b2:publication_workflow": "direct_publish",
+		"dct:identifier": "d952913c-451e-4b5c-817e-d578dc8a4469",
+		"dct:modified": "Wed, 21 Dec 2016 08:57:40 GMT",
+		"@type": "dcat:Catalog",
+		"b2:MemberRole": {
+			"dct:description": "Member role of the community \"LTER\"",
+			"@id": "com:d952913c451e4b5c817ed578dc8a4469:member",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 18,
+			"dct:title": "com:d952913c451e4b5c817ed578dc8a4469:member"
+		},
+		"dct:title": "LTER",
+		"b2:restricted_submission": false,
+		"b2:AdminRole": {
+			"dct:description": "Admin role of the community \"LTER\"",
+			"@id": "com:d952913c451e4b5c817ed578dc8a4469:admin",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 17,
+			"dct:title": "com:d952913c451e4b5c817ed578dc8a4469:admin"
+		},
+		"dct:issued": "Wed, 21 Dec 2016 08:57:40 GMT"
+	},
+	{
+		"@id": "https://trng-b2share.eudat.eu/api/communities/4ba7c0fd-1435-4313-9c13-4d888d60321a",
+		"foaf:logo": "/img/communities/nrm.png",
+		"dct:description": "Herbarium data.",
+		"@context": {
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"foaf": "http://xmlns.com/foaf/",
+			"dcat": "http://www.w3.org/ns/dcat#",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dct": "http://purl.org/dc/terms/",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"pro": "http://purl.org/spar/pro/"
+		},
+		"b2:publication_workflow": "direct_publish",
+		"dct:identifier": "4ba7c0fd-1435-4313-9c13-4d888d60321a",
+		"dct:modified": "Wed, 21 Dec 2016 08:57:40 GMT",
+		"@type": "dcat:Catalog",
+		"b2:MemberRole": {
+			"dct:description": "Member role of the community \"NRM\"",
+			"@id": "com:4ba7c0fd143543139c134d888d60321a:member",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 20,
+			"dct:title": "com:4ba7c0fd143543139c134d888d60321a:member"
+		},
+		"dct:title": "NRM",
+		"b2:restricted_submission": false,
+		"b2:AdminRole": {
+			"dct:description": "Admin role of the community \"NRM\"",
+			"@id": "com:4ba7c0fd143543139c134d888d60321a:admin",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 19,
+			"dct:title": "com:4ba7c0fd143543139c134d888d60321a:admin"
+		},
+		"dct:issued": "Wed, 21 Dec 2016 08:57:40 GMT"
+	},
+	{
+		"@id": "https://trng-b2share.eudat.eu/api/communities/8d963a29-5e19-492b-8cfe-97da4f54fad2",
+		"foaf:logo": "/img/communities/rda.png",
+		"dct:description": "Research Data Alliance",
+		"@context": {
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"foaf": "http://xmlns.com/foaf/",
+			"dcat": "http://www.w3.org/ns/dcat#",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dct": "http://purl.org/dc/terms/",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"pro": "http://purl.org/spar/pro/"
+		},
+		"b2:publication_workflow": "direct_publish",
+		"dct:identifier": "8d963a29-5e19-492b-8cfe-97da4f54fad2",
+		"dct:modified": "Wed, 21 Dec 2016 08:57:40 GMT",
+		"@type": "dcat:Catalog",
+		"b2:MemberRole": {
+			"dct:description": "Member role of the community \"RDA\"",
+			"@id": "com:8d963a295e19492b8cfe97da4f54fad2:member",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 22,
+			"dct:title": "com:8d963a295e19492b8cfe97da4f54fad2:member"
+		},
+		"dct:title": "RDA",
+		"b2:restricted_submission": true,
+		"b2:AdminRole": {
+			"dct:description": "Admin role of the community \"RDA\"",
+			"@id": "com:8d963a295e19492b8cfe97da4f54fad2:admin",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 21,
+			"dct:title": "com:8d963a295e19492b8cfe97da4f54fad2:admin"
+		},
+		"dct:issued": "Wed, 21 Dec 2016 08:57:40 GMT"
+	},
+	{
+		"@id": "https://trng-b2share.eudat.eu/api/communities/0c97d6d2-88da-473a-8d30-2f4e730ed4a2",
+		"foaf:logo": "/img/communities/epos.png",
+		"dct:description": "European Plate Observing System",
+		"@context": {
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"foaf": "http://xmlns.com/foaf/",
+			"dcat": "http://www.w3.org/ns/dcat#",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dct": "http://purl.org/dc/terms/",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"pro": "http://purl.org/spar/pro/"
+		},
+		"b2:publication_workflow": "direct_publish",
+		"dct:identifier": "0c97d6d2-88da-473a-8d30-2f4e730ed4a2",
+		"dct:modified": "Tue, 09 May 2017 13:45:39 GMT",
+		"@type": "dcat:Catalog",
+		"b2:MemberRole": {
+			"dct:description": "Member role of the community \"EPOS\"",
+			"@id": "com:0c97d6d288da473a8d302f4e730ed4a2:member",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 24,
+			"dct:title": "com:0c97d6d288da473a8d302f4e730ed4a2:member"
+		},
+		"dct:title": "EPOS",
+		"b2:restricted_submission": false,
+		"b2:AdminRole": {
+			"dct:description": "Admin role of the community \"EPOS\"",
+			"@id": "com:0c97d6d288da473a8d302f4e730ed4a2:admin",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 23,
+			"dct:title": "com:0c97d6d288da473a8d302f4e730ed4a2:admin"
+		},
+		"dct:issued": "Tue, 09 May 2017 13:45:39 GMT"
+	},
+	{
+		"@id": "https://trng-b2share.eudat.eu/api/communities/3b04f6f0-f52c-42c6-ba02-db7a8d68aea6",
+		"foaf:logo": "/img/communities/workflow.png",
+		"dct:description": "Test community for publication_workflow",
+		"@context": {
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"foaf": "http://xmlns.com/foaf/",
+			"dcat": "http://www.w3.org/ns/dcat#",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dct": "http://purl.org/dc/terms/",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"pro": "http://purl.org/spar/pro/"
+		},
+		"b2:publication_workflow": "direct_publish",
+		"dct:identifier": "3b04f6f0-f52c-42c6-ba02-db7a8d68aea6",
+		"dct:modified": "Tue, 31 Oct 2017 10:45:06 GMT",
+		"@type": "dcat:Catalog",
+		"b2:MemberRole": {
+			"dct:description": "Member role of the community \"workflow\"",
+			"@id": "com:3b04f6f0f52c42c6ba02db7a8d68aea6:member",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 26,
+			"dct:title": "com:3b04f6f0f52c42c6ba02db7a8d68aea6:member"
+		},
+		"dct:title": "workflow",
+		"b2:restricted_submission": false,
+		"b2:AdminRole": {
+			"dct:description": "Admin role of the community \"workflow\"",
+			"@id": "com:3b04f6f0f52c42c6ba02db7a8d68aea6:admin",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 25,
+			"dct:title": "com:3b04f6f0f52c42c6ba02db7a8d68aea6:admin"
+		},
+		"dct:issued": "Tue, 31 Oct 2017 10:45:06 GMT"
+	},
+	{
+		"@id": "https://trng-b2share.eudat.eu/api/communities/2854dbc2-59d7-4d6b-bdbd-a7bee231c7f0",
+		"foaf:logo": "/img/communities/liferespira.png",
+		"dct:description": "Urban air quality data",
+		"@context": {
+			"b2": "https://b2share.eudat.eu/ontology/b2share/",
+			"foaf": "http://xmlns.com/foaf/",
+			"dcat": "http://www.w3.org/ns/dcat#",
+			"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+			"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+			"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+			"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o#",
+			"owl": "http://www.w3.org/2002/07/owl#",
+			"dct": "http://purl.org/dc/terms/",
+			"xsd": "http://www.w3.org/2001/XMLSchema#",
+			"pro": "http://purl.org/spar/pro/"
+		},
+		"b2:publication_workflow": "direct_publish",
+		"dct:identifier": "2854dbc2-59d7-4d6b-bdbd-a7bee231c7f0",
+		"dct:modified": "Wed, 10 Jan 2018 14:02:31 GMT",
+		"@type": "dcat:Catalog",
+		"b2:MemberRole": {
+			"dct:description": "Member role of the community \"LIFE+RESPIRA\"",
+			"@id": "com:2854dbc259d74d6bbdbda7bee231c7f0:member",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 28,
+			"dct:title": "com:2854dbc259d74d6bbdbda7bee231c7f0:member"
+		},
+		"dct:title": "LIFE+RESPIRA",
+		"b2:restricted_submission": false,
+		"b2:AdminRole": {
+			"dct:description": "Admin role of the community \"LIFE+RESPIRA\"",
+			"@id": "com:2854dbc259d74d6bbdbda7bee231c7f0:admin",
+			"@type": "pro:PublishingRole",
+			"dct:identifier": 27,
+			"dct:title": "com:2854dbc259d74d6bbdbda7bee231c7f0:admin"
+		},
+		"dct:issued": "Wed, 10 Jan 2018 14:02:31 GMT"
+	}
+]
 ```
 https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/src/fair/tests/data/fdp_l2_catalogs.json
 
+**3. Catalog (level 2): catalog**
 http://localhost:8000/catalogs/c4234f93-da96-4d2f-a2c8-fa83d0775212
+
+```json
+https://raw.githubusercontent.com/jonimoreira/B2SHARE-FAIR/master/src/fair/tests/data/fdp_l2_catalog_c4234f93-da96-4d2f-a2c8-fa83d0775212.json
+```
+
+
+**4. Datasets (level 3): datasets with query string**
 http://localhost:8000/datasets/?page=1&q=test&size=10&sort=mostrecent&community:c4234f93-da96-4d2f-a2c8-fa83d0775212
+
+```json
+
+```
+
+**5. Datasets (level 3): dataset**
 http://localhost:8000/datasets/1de2fed054f14efcbb1a9d68ef4e1878
+
+```json
+
+```
+
+**6. Distributions (level 4): distributions (versions of a file) **
 http://localhost:8000/distributions/3172cf1b-e4fb-42db-82c4-ea5aa04c84c2
 
+```json
+
+```
+
+**Performance analysis:**
 
 Performance analysis of the total transaction time to access a resource, comparing the method call GET: 
 **(A) B2SHARE-FAIR REST API resource x (B) BS2SHARE REST API resource (equivalent/mapped) **
