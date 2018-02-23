@@ -618,16 +618,15 @@ Performance analysis of the total transaction time to access a resource, compari
 * B2SHARE-FAIR API: same above (together)
 * B2SHARE API: https://trng-b2share.eudat.eu/
 
-1. Min: 6.13%  |  Max: 11.71%
+1. Min: 06.13%  |  Max: 11.71%
 2. Min: 35.61%  |  Max: 42.35%
-3. Average: (A) XXms ==> (B) YYms, difference = 
-4. (A) XXms ==> (B) YYms, difference = 
-5. Average: (A) XXms ==> (B) YYms, difference = 
-6. Average: (A) XXms ==> (B) YYms, difference = 
-7. Average: (A) XXms ==> (B) YYms, difference = 
+3. Min: 11.81%  |  Max: 32.73%
+4. Min: 09.50%  |  Max: 12.91%
+5. Min: 14.92%  |  Max: 19.18%
+6. Min: 09.62%  |  Max: 12.03%
+7. Min: 10.33%  |  Max: 14.82%
 
 **Obs.:** an algorithm of anomalies detection was implemented to remove noisy measurements:
-
 ```json
         std_dev = statistics.stdev(results)
         mean = statistics.mean(results)
@@ -644,14 +643,14 @@ Performance analysis of the total transaction time to access a resource, compari
 
 
 The test rounds had the variables: 
-* numCalls = number of synchronous calls
-* numCallsBlocks = each numCalls calls were executed by this number of blocks
-* difference = % of the overhead comparing B2SHARE-FAIR with B2SHARE 
-* anomalies = number of anomalies found within numCallsBlocks blocks  
+* `numCalls`= number of synchronous calls
+* `numCallsBlocks` = each numCalls calls were executed by this number of blocks
+* `difference` = % of the overhead comparing B2SHARE-FAIR with B2SHARE 
+* `anomalies` = number of anomalies found within numCallsBlocks blocks  
 
 **Obs.:** a threat to this validation observed in this scenario, which probably affected the results (for worst), is that both B2SHARE-FAIR REST API and the tests scripts were executed together in the same environment (VM described above).
 
-## Conclusions and outcomes
+## Conclusions
 
 The POC showed the efficacy of the approach, demonstrating how to enable B2SHARE data repository to be compliant with the FDP specification. Each requirement was addressed: 
 
@@ -664,7 +663,7 @@ The POC showed the efficacy of the approach, demonstrating how to enable B2SHARE
 **R3. Identify mappings between B2SHARE and FDP **
 > > The solution was inspired in the approaches of MDE transformation and semantic translation, which enable mappings between data representations. Therefore, prior knowledge in these researches supported the identification of mappings between B2SHARE REST API and FDP.  
 
-The POC validation showed that the automatic translations could produce the desired results in terms of compliance with FDP specification. Results show that all metadata used by B2SHARE-FAIR follow the metadata of the FDP layers, metadata from other existing ontologies (e.g. PRO) and the B2SHARE ontology. Furthermore, the performance analysis illustrated a worst scenario where the test scripts and B2SHARE-FAIR REST run in parallel (concurring resources) in a basic and powerless VM. Even so, the results showed that this solution can provide an adequate performance, where the smaller overhead was measured as 6.13% and the higher overhead was measured as XX.XX%. We believe that the overhead caused by the proxy is due to (1) network latency between the servers; and (2) the low capacity of the application server where B2SHARE-FAIR was deployed. Therefore, we believe that this performance can be improved by deployment configurations. 
+The POC validation showed that the automatic translations could produce the desired results in terms of compliance with FDP specification. Results show that all metadata used by B2SHARE-FAIR follow the metadata of the FDP layers, metadata from other existing ontologies (e.g. PRO) and the B2SHARE ontology. Furthermore, the performance analysis illustrated a worst scenario where the test scripts and B2SHARE-FAIR REST run in parallel (concurring resources) in a basic and powerless VM. Even so, the results showed that this solution can provide an adequate performance, where the smaller overhead was measured as 6.13% and the higher overhead was measured as 42.35%. We believe that the overhead caused by the proxy is due to (1) network latency between the servers; and (2) the low capacity of the application server where B2SHARE-FAIR was deployed. Therefore, we believe that this performance can be improved by deployment configurations. 
 
 Among the open issues discovered as outcome of this POC, we highlight:
 1. It is required to adopt a well-established process to manage the translations for the root and community schemas, i.e. for each metadata of the record level (FDP dataset). We believe that a procedure should be implanted, for example:  
