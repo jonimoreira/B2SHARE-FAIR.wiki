@@ -62,13 +62,17 @@ The solution is inspired in the research on model-driven engineering (MDE) and s
 
 ![B2SHARE entities ("concepts")](https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/docs/mde_transformations_bambrilla.png) 
 
-**Def. Semantic translation**: “process of changing the underlying semantics of a piece of knowledge. Given some information described semantically, in terms of a source ontology, it is transformed into information described in terms of a target ontology” [6]
+**Semantic translation**: “process of changing the underlying semantics of a piece of knowledge. Given some information described semantically, in terms of a source ontology, it is transformed into information described in terms of a target ontology” [6]
 
 Although B2SHARE does not provide an ontology, we consider its metadata model as a "piece of knowledge". Therefore, the solution is the implementation of translations from B2SHARE REST API resources (source) to FDP levels (target) to be executed at runtime as a proxy of B2SHARE REST API. The communication diagram illustrating the translation of the third level of FDP, the data repository itself. The user accesses B2SHARE-FAIR REST API, which makes a synchronous call to B2SHARE REST API and transforms the data received (as JSON) to JSON-LD, providing data semantically enriched. 
 
 ![B2SHARE entities ("concepts")](https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/docs/communication_diagram.png) 
 
-The solution is implemented through GET endpoints, illustrated in figure below. FDP level 1 (data repository) is implemented through `/fdp/`, which makes synchronous call to `/api/` resource. FDP level 2 (catalog) is implemented through `/catalogs/`, which makes synchronous call to `/communities/` resource. FDP level 3 (dataset) is implemented through `/datasets/`, which makes synchronous call to `/records/` resource. FDP level 4 (distribution) is implemented through `/distributions/`, which makes synchronous call to `/files/` resource.
+The solution is implemented through GET endpoints, illustrated in figure below. 
+>> FDP level 1 (data repository) is implemented through `/fdp/`, which makes synchronous call to `/api/` resource. 
+>> FDP level 2 (catalog) is implemented through `/catalogs/`, which makes synchronous call to `/communities/` resource. 
+>> FDP level 3 (dataset) is implemented through `/datasets/`, which makes synchronous call to `/records/` resource. 
+>> FDP level 4 (distribution) is implemented through `/distributions/`, which makes synchronous call to `/files/` resource.
  
 ![B2SHARE entities ("concepts")](https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/docs/components_diagram.png) 
 
@@ -102,8 +106,45 @@ https://trng-b2share.eudat.eu/api/
 
 B2SHARE-FAIR REST API functional tests and result:
 http://localhost:8000/fdp/
->> Result: 
+
+{
+	"r3d:startDate": "01/01/2016",
+	"b2:b2note_url": "https://b2note.bsc.es/interface_main.html",
+	"@context": {
+		"r3d": "http://www.re3data.org/schema/3-0/",
+		"foaf": "http://xmlns.com/foaf/",
+		"dcat": "http://www.w3.org/ns/dcat#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema/",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"lang": "http://id.loc.gov/vocabulary/iso639-1/",
+		"fdp": "http://rdf.biosemantics.org/ontologies/fdp-o/",
+		"owl": "http://www.w3.org/2002/07/owl#",
+		"b2": "https://b2share.eudat.eu/ontology/b2share/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"dct": "http://purl.org/dc/terms/"
+	},
+	"@type": "r3d:Repository",
+	"r3d:repositoryIdentifier": "https://trng-b2share.eudat.eu/fdp-repositoryID",
+	"dct:publisher": "SURFsara",
+	"b2:b2access_registration_link": "https://b2access.eudat.eu/",
+	"b2:site_function": "trng",
+	"b2:terms_of_use_link": "http://hdl.handle.net/11304/e43b2e3f-83c5-4e3f-b8b7-18d38d37a6cd",
+	"@id": "https://trng-b2share.eudat.eu/",
+	"dct:hasVersion": "2.1.1",
+	"r3d:institution": "SURFsara",
+	"r3d:institutionCountry": "The Netherlands",
+	"dct:description": "The EUDAT B2SHARE data repository as a web application",
+	"fdp:metadataIssued": "01/01/2016",
+	"b2:training_site_link": "",
+	"dct:identifier": "https://trng-b2share.eudat.eu/",
+	"fdp:metadataModified": "23/02/2018",
+	"fdp:metadataIdentifier": "https://trng-b2share.eudat.eu/fdp-metadataID",
+	"dct:title": "EUDAT B2SHARE data repository",
+	"r3d:lastUpdate": "23/02/2018",
+	"rdfs:label": "EUDAT B2SHARE data repository"
+}
 https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/src/fair/tests/data/fdp_l1_fdp.json
+
 
 http://localhost:8000/catalogs/
 http://localhost:8000/catalogs/c4234f93-da96-4d2f-a2c8-fa83d0775212
