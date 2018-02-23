@@ -581,7 +581,7 @@ https://github.com/jonimoreira/B2SHARE-FAIR/blob/master/src/fair/tests/data/fdp_
 **Performance analysis:**
 
 Performance analysis of the total transaction time to access a resource, comparing the method call GET: 
-**(A) B2SHARE-FAIR REST API resource x (B) BS2SHARE REST API resource (equivalent/mapped) **
+**(A) B2SHARE-FAIR REST API resource x (B) BS2SHARE REST API resource (equivalent/mapped)**
 
 1. (A) '/fdp/' ==> (B) '/api/' :`B2SHARE-FAIR/src/proxy/tests/test_webapp.py` 
 2. (A) '/catalogs/' ==> (B) '/communities/' : `B2SHARE-FAIR/src/proxy/tests/test_communities.py`
@@ -590,6 +590,7 @@ Performance analysis of the total transaction time to access a resource, compari
 5. (A) '/datasets/{_id}' ==> (B) '/records/{_id}' : `B2SHARE-FAIR/src/proxy/tests/test_records.py`
 6. (A) '/datasets/{_qs}' ==> (B) '/records/{_qs}' : `B2SHARE-FAIR/src/proxy/tests/test_records.py`
 7. (A) '/distributions/{_id}' ==> (B) '/files/{_id}' : `B2SHARE-FAIR/src/proxy/tests/test_files.py`
+
 
 
 - Test cases compute the total time to access the resource 1000 times (consecutively):
@@ -602,6 +603,7 @@ Performance analysis of the total transaction time to access a resource, compari
 7. Ten test cases: ten files (buckets) pre-selected, varying the number of contents (versions)
 
 
+
 - Test data (input):
 1. NA
 2. NA
@@ -611,10 +613,10 @@ Performance analysis of the total transaction time to access a resource, compari
 6. QSs: { "?page=2&size=10&sort=mostrecent&q=test", "?page=1&size=10&sort=mostrecent&q=community:99916f6f-9a2c-4feb-a342-6552ac7f1529" }
 7. ID: { "88699ea0-e199-43f7-8a16-d311ecfa02e1", "5c11832e-444d-4740-8bdc-1fb55d12eeef", "25486e34-4f9c-4605-b0a5-f5f7e48d11b2", "c89a695c-f4c7-4ee5-a4b0-eda2f79dbdd9", "940fa97e-9a79-4ec0-9327-8f6b0b504b41", "eb6ebb0f-6b33-4972-87dd-78e6e281d3b9", "f91a4583-6f7e-4e6a-9bde-c75a635a4cef", "9bd0a681-d93f-46f9-8b37-c67e6edee571", "2d3af417-0de0-4b88-86d9-320b2084a945", "d5001514-5f6f-47f5-8ec2-5ed8c3629b7f" }
 
-### Results - total transaction time of FDP overhead:
+### Results: FDP overhead (total transaction time):
 
 **Test environment (I)**
-* Test scripts: local VM Ubuntu 16, 4GB memory, 1 CPU, 64-bit
+* Test scripts: local VM Ubuntu 16.04, 4GB memory, 1 CPU, 64-bit
 * B2SHARE-FAIR API: same above (together)
 * B2SHARE API: https://trng-b2share.eudat.eu/
 
@@ -626,13 +628,11 @@ Performance analysis of the total transaction time to access a resource, compari
 6. Average: (A) XXms ==> (B) YYms, difference = 
 7. Average: (A) XXms ==> (B) YYms, difference = 
 
-<add bar graph: x = #test case; y = XXms; bar 1 (A), bar 2 (B)
-
 **Obs.:** a threat to this validation observed in this scenario, which probably affected the results (for worst), is that both B2SHARE-FAIR REST API and the tests scripts were executed together in the same environment (VM described above).
 
 ## Conclusions and outcomes
 
-The POC validated the efficacy of the approach, demonstrating how to enable B2SHARE data repository to be compliant with the FDP specification. Each requirement was addressed: 
+The POC showed the efficacy of the approach, demonstrating how to enable B2SHARE data repository to be compliant with the FDP specification. Each requirement was addressed: 
 
 **R1. Develop “non-intrusive” solution (decoupled to B2SHARE)**
 > > No changes in B2SHARE code and/or data insertion were necessary. The REST APIs accomplished their role on enabling the integration of B2SHARE with B2SHARE-FAIR in a decoupled manner, following SOA 2.0 principles. 
@@ -643,14 +643,16 @@ The POC validated the efficacy of the approach, demonstrating how to enable B2SH
 **R3. Identify mappings between B2SHARE and FDP **
 > > The solution was inspired in the approaches of MDE transformation and semantic translation, which enable mappings between data representations. Therefore, prior knowledge in these researches supported the identification of mappings between B2SHARE REST API and FDP.  
 
+The POC validation showed that the automatic translations could produce the desired results in terms of compliance with FDP specification. Results show that all metadata used by B2SHARE-FAIR follow the metadata of the FDP layers, metadata from other existing ontologies (e.g. PRO) and the B2SHARE ontology. Furthermore, the performance analysis illustrated a worst scenario where the test scripts and B2SHARE-FAIR REST run in parallel (concurring resources) in a basic and powerless VM. Even so, the results showed that this solution can provide an adequate performance, where the smaller overhead was measured as 6.13% and the higher overhead was measured as XX.XX%. We believe that the overhead caused by the proxy is due to (1) network latency between the servers; and (2) the low capacity of the application server where B2SHARE-FAIR was deployed. Therefore, we believe that this performance can be improved by deployment configurations. 
+
 Among the open issues discovered as outcome of this POC, we highlight:
-*(1) Adopt a methodology to create the translations for the root and community schemas, i.e. for each metadata of the record level (FDP dataset):
+*(1) It is required to adopt a well-established process to manage the translations for the root and community schemas, i.e. for each metadata of the record level (FDP dataset). We believe that a procedure should be implanted, for example:  
 *(a) Check FDP specification for an equivalent metadata;
 *(b) If not found in the FDP spec, search standardized ontologies presenting equivalent metadata and chose one;
 *(c) If not found, then create/extend an ontology with the metadata;
 *(d) Validate the equivalence translation 
 
-Example: in the message below, what would be an equivalent metadata for "open_access"?
+Example: in the message below, what would be an equivalent metadata for "open_access"? How to find an existing ontology providing an equivalent metadata? 
 
      "metadata": {
           "$schema": "https://trng-b2share.eudat.eu/api/communities/e9b9792e-79fb-4b07-b6b4-b9c2bd06d095/schemas/0#/json_schema", 
