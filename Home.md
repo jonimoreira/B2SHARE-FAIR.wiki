@@ -592,7 +592,6 @@ Performance analysis of the total transaction time to access a resource, compari
 7. (A) '/distributions/{_id}' ==> (B) '/files/{_id}' : `B2SHARE-FAIR/src/proxy/tests/test_files.py`
 
 
-
 - Test cases compute the total time to access the resource 1000 times (consecutively):
 1. One test case executing 10 calls for {10, 20, 30, 40, 50, 100} times. 
 2. One test case executing 10 calls for {10, 20, 30, 40, 50, 100} times. 
@@ -602,6 +601,7 @@ Performance analysis of the total transaction time to access a resource, compari
 6. Two test cases: two query strings pre-selected
 7. Ten test cases: ten files (buckets) pre-selected, varying the number of contents (versions)
 
+**Obs.:** an algorithm of anomalies detection was implemented to remove noisy measurements:
 
 
 - Test data (input):
@@ -620,7 +620,7 @@ Performance analysis of the total transaction time to access a resource, compari
 * B2SHARE-FAIR API: same above (together)
 * B2SHARE API: https://trng-b2share.eudat.eu/
 
-1. Min: 7.34%  |  Max: 11.71%
+1. Min: 6.13%  |  Max: 11.71%
 2. Min: 35.61%  |  Max: 42.35%
 3. Average: (A) XXms ==> (B) YYms, difference = 
 4. (A) XXms ==> (B) YYms, difference = 
