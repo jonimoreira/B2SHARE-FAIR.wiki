@@ -18,9 +18,9 @@ FDP metadata specification consists of 5 layers of metadata:
 * **L2. Metadata about the catalog/groups of datasets**
 * **L3. Metadata about the datasets**
 * **L4. Metadata about the dataset’s distributions**
-* **L5. Metadata about the data record (structure and content, e.g. domain, range of the values, relations, types)
+* **L5. Metadata about the data record (structure and content, e.g. domain, range of the values, relations, types)**
 
-**Obs.:** "L5. Metadata about the data record" is **OUT OF THE SCOPE** of this project due to its complexity.
+**Obs.: "L5" is OUT OF THE SCOPE of this project due to its complexity.**
  
 The content of these metadata needs to be stored and, once having the metadata stored, the metadata needs to be exposed also according to FDP specification.
 
